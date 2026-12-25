@@ -14,6 +14,9 @@ where f.stage = 'AOC' and f.is_real
 alter table vt add column yr_award int;
 update vt set yr_award = extract(year from award_date)::int;
 create unique index on vt (tender_id);
+create index on vt (org_id, award_date);
+create temp table org_name as select org_id, min(org_name) as org_name from vt group by 1;
+create unique index on org_name (org_id);
 
 create temp table win as
 select distinct b.tender_id, b.bidder_id

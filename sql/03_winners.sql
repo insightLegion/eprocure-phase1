@@ -36,10 +36,11 @@ group by yr order by yr;
 -- all-time private winners: wins, buyers, years, and the share of wins that come from the single biggest buyer
 create temp table pb as
 select w.bidder_id, v.org_id, count(*) n from win w join vt v using (tender_id) group by 1, 2;
+create index on pb (bidder_id, n desc);
 create temp table r_q2_overall as
 select c.bidder_id, c.name as bidder_name, c.class, a.wins, a.buyers, a.first_yr, a.last_yr, a.years_active,
        round(100.0 * t.n / a.wins, 1) as top_buyer_pct, t.org_id as top_buyer_id,
-       (select min(org_name) from vt where vt.org_id = t.org_id) as top_buyer_name
+       (select org_name from org_name where org_name.org_id = t.org_id) as top_buyer_name
 from (select w.bidder_id, count(*) wins, count(distinct v.org_id) buyers, min(v.yr_award) first_yr, max(v.yr_award) last_yr,
              count(distinct v.yr_award) years_active
       from win w join vt v using (tender_id) group by 1) a
@@ -51,7 +52,7 @@ order by a.wins desc;
 -- strongest buyer-bidder ties: the bidder's wins at one buyer as a share of that buyer's verified tenders
 create temp table org_n as select org_id, count(*) n from vt group by 1;
 create temp table r_q2_buyer_tie as
-select pb.org_id, (select min(org_name) from vt where vt.org_id = pb.org_id) as org_name, c.bidder_id, c.name as bidder_name, c.class,
+select pb.org_id, (select org_name from org_name where org_name.org_id = pb.org_id) as org_name, c.bidder_id, c.name as bidder_name, c.class,
        pb.n as wins_at_buyer, o.n as buyer_verified_tenders, round(100.0 * pb.n / o.n, 1) as share_of_buyer_pct
 from pb join org_n o using (org_id) join bc c using (bidder_id)
 where pb.n >= 20 order by share_of_buyer_pct desc;

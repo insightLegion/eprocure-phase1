@@ -39,6 +39,8 @@ from pair p join org_span s using (org_id)
 where p.first_win >= s.org_first + interval '365 days' and p.first_win + interval '365 days' <= s.org_last;
 delete from started where wins_first_365d < 6 or 10 * wins_first_365d < buyer_awards_same_window;
 
+-- other_pairs_*_same_year: a high number means the whole buyer changed suppliers that year (buyer-level change); a low
+-- number means this pair stands out.
 -- bids before / after (did the bidder keep bidding at that buyer after the last win, or bid before the first win?)
 create temp table cand as select org_id, bidder_id from stopped union select org_id, bidder_id from started;
 create temp table bids as
@@ -50,19 +52,21 @@ join cand c on c.bidder_id = b.bidder_id and c.org_id = f.org_id;
 create index on bids (org_id, bidder_id);
 
 create temp table r_q3_stopped as
-select s.org_id, (select min(org_name) from vt where vt.org_id = s.org_id) as org_name, s.bidder_id, c.name as bidder_name, c.class,
+select s.org_id, (select org_name from org_name where org_name.org_id = s.org_id) as org_name, s.bidder_id, c.name as bidder_name, c.class,
        s.wins, s.win_years, s.first_win::date, s.last_win::date, round(s.median_gap_days::numeric) as median_gap_days,
        s.days_since_last_win, s.wins_last_365d_before_stop, s.buyer_awards_same_window, s.buyer_awards_after,
+       (select count(*) - 1 from stopped t where t.org_id = s.org_id and extract(year from t.last_win) = extract(year from s.last_win)) as other_pairs_stopped_same_year,
        (select count(*) from bids b where b.org_id = s.org_id and b.bidder_id = s.bidder_id and b.published_at > s.last_win) as bids_after_last_win,
        (select count(*) from bids b where b.org_id = s.org_id and b.bidder_id = s.bidder_id and b.published_at > s.last_win and b.won) as wins_after_last_win_any_stage
 from stopped s join bc c using (bidder_id) order by s.wins desc;
 \copy r_q3_stopped to 'results/q3_stopped_named.csv' csv header
 
 create temp table r_q3_started as
-select s.org_id, (select min(org_name) from vt where vt.org_id = s.org_id) as org_name, s.bidder_id, c.name as bidder_name, c.class,
+select s.org_id, (select org_name from org_name where org_name.org_id = s.org_id) as org_name, s.bidder_id, c.name as bidder_name, c.class,
        s.wins, s.win_years, s.org_first::date as buyer_first_award, s.first_win::date, s.last_win::date,
        s.wins_first_365d, s.buyer_awards_same_window,
        round(100.0 * s.wins_first_365d / s.buyer_awards_same_window, 1) as share_of_buyer_pct,
+       (select count(*) - 1 from started t where t.org_id = s.org_id and extract(year from t.first_win) = extract(year from s.first_win)) as other_pairs_started_same_year,
        (select count(*) from bids b where b.org_id = s.org_id and b.bidder_id = s.bidder_id and b.published_at < s.first_win) as bids_before_first_win
 from started s join bc c using (bidder_id) order by s.wins desc;
 \copy r_q3_started to 'results/q3_started_named.csv' csv header
