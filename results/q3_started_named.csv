@@ -1,0 +1,112 @@
+org_id,org_name,bidder_id,bidder_name,class,wins,win_years,buyer_first_award,first_win,last_win,wins_first_365d,buyer_awards_same_window,share_of_buyer_pct,other_pairs_started_same_year,bids_before_first_win
+223,"DG,BSF,MHA",48675,shivalaycorporation,trade_name,74,5,2013-02-21,2021-07-19,2025-03-12,15,99,15.2,1,31
+570,"National Aluminium Company Limited,NALCO",3221,Seaways Shipping and Logistics Limited,company,51,5,2012-10-16,2013-12-09,2026-01-08,18,60,30.0,1,3
+845,The State Trading Corporation of India Ltd,45194,ANNALAKSHMI EXPORTS,trade_name,50,6,2015-07-07,2016-08-23,2021-07-28,23,68,33.8,2,6
+62,Bharat Sanchar Nigam Limited,107252,M/S AJAY KUMAR CONTRACTOR,trade_name,46,4,2013-02-19,2022-01-17,2026-10-20,18,66,27.3,0,21
+223,"DG,BSF,MHA",132406,Munitions India Limited Pune,needs_context,43,4,2013-02-21,2023-03-07,2026-03-11,24,116,20.7,0,24
+49,Assam Rifles - MHA,25823,M/s Ravina Enterprise,trade_name,43,8,2014-11-20,2017-09-15,2026-10-17,14,131,10.7,0,21
+223,"DG,BSF,MHA",26529,M/s Nadeshvari Electricals,trade_name,41,6,2013-02-21,2021-07-19,2026-10-28,11,99,11.1,1,173
+845,The State Trading Corporation of India Ltd,10379,SRI SRINIVASA TRADERS,trade_name,40,6,2015-07-07,2016-09-29,2026-10-17,18,55,32.7,2,14
+313,Heavy Water Board,126491,naresh constructions,trade_name,37,4,2021-12-02,2023-01-17,2026-10-08,12,112,10.7,0,28
+162,Delhi Milk Scheme,10702,M/S R.V.ELECTRICAL ENTERPRISES PRIVATE LTD.,company,34,4,2014-01-20,2020-01-31,2026-08-28,24,122,19.7,1,38
+302,Government of India Stationery Office,58051,SONI POLYMERS PRIVATE LIMITED,company,33,4,2012-10-17,2017-10-24,2026-07-20,20,117,17.1,0,20
+570,"National Aluminium Company Limited,NALCO",3227,PAREKH MARINE AGENCIES PVT LTD,company,32,4,2012-10-16,2014-03-01,2017-01-07,11,43,25.6,1,6
+485,Mahanagar Telephone Nigam Limited,5357,M/s Satyam Enterprises,trade_name,31,3,2015-06-01,2019-07-05,2026-12-23,29,92,31.5,2,16
+229,"DG Sashastra Seema Bal,MHA",51586,Mohd. Mustafa Ansari,person_or_group,30,8,2013-12-20,2017-09-18,2024-04-08,6,57,10.5,0,3
+49,Assam Rifles - MHA,46110,Prabir Kumar Roy,person_or_group,30,4,2014-11-20,2023-01-28,2026-08-18,14,97,14.4,1,53
+285,Food Corporation of India,144757,right weighing systems and services,trade_name,29,3,2013-07-18,2024-04-18,2026-11-08,23,109,21.1,1,25
+751,Postgraduate Institute of Medical and Education and Research Chandigarh,148360,SHRI SIDHI VINAYAK CO,trade_name,28,4,2020-08-21,2023-04-19,2026-07-18,11,45,24.4,0,4
+591,National Council for Cement and Building Materials,9908,AIMIL LIMITED,company,28,5,2015-11-18,2018-07-29,2026-10-17,24,75,32.0,2,63
+223,"DG,BSF,MHA",132409,ADVANCED WEAPONS AND EQUIPMENT INDIA LIMITED,needs_context,27,3,2013-02-21,2024-01-23,2026-10-09,20,131,15.3,1,18
+321,Hindustan Steelworks Construction Limited,98985,M/s Jitu Construction,trade_name,26,4,2014-09-12,2019-06-19,2022-12-22,10,83,12.0,0,2
+273,Employees State Insurance Corporation,4391,Hindustan Steelworks Construction Limited,company,24,3,2019-05-30,2023-06-05,2025-04-01,9,36,25.0,0,45
+226,"DG,National Security Guard,MHA",28060,N.K.ENTERPRISE,trade_name,23,4,2013-07-05,2017-07-01,2020-06-07,10,29,34.5,0,12
+751,Postgraduate Institute of Medical and Education and Research Chandigarh,140293,ANAYA MEDILINE SERVICES,trade_name,21,5,2020-08-21,2022-03-10,2026-08-14,9,34,26.5,0,2
+459,Jamia Millia Islamia,61016,MOHD AKRAM,person_or_group,21,5,2017-11-02,2020-01-24,2025-11-13,9,31,29.0,0,4
+459,Jamia Millia Islamia,62874,SONU CONSTRUCTION COMPANY,trade_name,21,3,2017-11-02,2024-10-16,2026-08-16,11,88,12.5,0,16
+162,Delhi Milk Scheme,14937,Jain Enterprises,trade_name,21,4,2014-01-20,2020-06-10,2026-08-28,15,124,12.1,1,9
+806,Sikkim University,28318,S.R.N. SCIENTIFIC,person_or_group,21,4,2016-08-31,2018-06-14,2024-03-28,17,85,20.0,2,13
+240,Directorate General of Lighthouses and Lightships,112547,SRINIVAS DONDAPATI,person_or_group,20,5,2014-09-24,2021-12-08,2025-08-01,7,67,10.4,0,9
+409,Indian Institute of Technology Mandi,24216,SHARMA ELECTRICAL CO.,trade_name,20,8,2015-10-14,2018-03-09,2026-02-26,7,26,26.9,0,1
+753,President Secretariat,12243,green solutions,trade_name,19,2,2013-08-08,2015-06-19,2016-07-20,17,20,85.0,2,14
+570,"National Aluminium Company Limited,NALCO",3225,TRANSWORLD GLS (INDIA) PRIVATE LIMITED,company,19,3,2012-10-16,2013-10-30,2015-12-07,15,62,24.2,1,5
+638,National Institute of Science Education and Research - Odisha,99845,CIDERMATICS PRIVATE LIMITED,company,19,3,2019-11-01,2022-06-13,2024-03-04,13,102,12.7,0,4
+160,Delhi Development Authority,5396,MS BHARAT BUILDING CONSTRUCTION COMPANY,trade_name,18,3,2014-03-11,2016-06-23,2019-09-02,16,136,11.8,0,250
+233,"Directorate General Health Services,MHFW",5921,Hi-Tech Medicos,trade_name,18,1,2013-11-13,2016-10-06,2016-10-06,18,39,46.2,1,69
+459,Jamia Millia Islamia,154761,MOHD ASLAM,person_or_group,18,2,2017-11-02,2025-02-10,2026-01-27,18,82,22.0,0,13
+285,Food Corporation of India,144805,EASTERN SYSTEMS AND SERVICES,trade_name,17,3,2013-07-18,2024-06-27,2026-09-14,16,112,14.3,1,2
+753,President Secretariat,12288,Baleshwar,person_or_group,16,2,2013-08-08,2015-04-27,2016-08-03,11,18,61.1,2,16
+485,Mahanagar Telephone Nigam Limited,5677,Mahajan Sales Corporation,trade_name,16,2,2015-06-01,2019-06-17,2020-02-07,16,93,17.2,2,11
+334,Indian Air Force,9584,vishal and company,trade_name,16,3,2015-09-23,2017-11-06,2019-11-11,10,19,52.6,1,23
+224,"DG,CRPF,MHA",72100,M/s Ranjeet Sharma,person_or_group,16,4,2013-05-29,2019-08-10,2025-06-16,14,95,14.7,0,9
+682,National Project Implementation Unit - World Bank Tenders,41487,kanta enterprises,trade_name,16,2,2020-11-11,2025-06-18,2026-09-30,13,55,23.6,1,9
+459,Jamia Millia Islamia,34192,Mohd Arif,person_or_group,16,5,2017-11-02,2019-06-19,2026-01-10,10,49,20.4,0,13
+753,President Secretariat,5777,PIONEER HORTICULTURIST PVT LTD,company,16,2,2013-08-08,2015-04-27,2016-07-20,11,18,61.1,2,6
+579,National Centre for Antarctic and Ocean Research,64812,TechBean Systems Pvt. Ltd.,company,16,2,2017-01-05,2019-01-31,2026-10-19,15,44,34.1,1,8
+328,IIT BHUBANESWAR,144909,PRADEEP KUMAR PRADHAN,person_or_group,15,2,2020-03-12,2025-08-06,2026-06-16,15,41,36.6,0,7
+49,Assam Rifles - MHA,46008,Mani Kanta Sharma,person_or_group,15,4,2014-11-20,2022-09-21,2026-07-23,10,91,11.0,0,43
+443,Institute of Secretariat Training and Management,84005,Corporate tours and travels,person_or_group,14,3,2017-02-16,2018-03-16,2026-03-28,6,25,24.0,1,2
+485,Mahanagar Telephone Nigam Limited,1452,Blue Star Ltd.,company,14,2,2015-06-01,2019-07-15,2026-07-02,13,87,14.9,2,10
+160,Delhi Development Authority,5767,LAMBERT SECURITY MANAGEMENT PRIVATE LIMITED,company,14,3,2014-03-11,2023-02-07,2026-10-16,12,109,11.0,0,746
+845,The State Trading Corporation of India Ltd,45199,M/S ARUNNACHALA IMPEX PRIVATE LIMITED,company,14,3,2015-07-07,2016-08-12,2020-12-03,8,66,12.1,2,4
+398,Indian institute of Technology - Dharwad,153730,Nextera Distribution and Services pvt ltd,company,14,3,2023-07-28,2024-09-12,2026-03-19,11,50,22.0,3,5
+806,Sikkim University,48805,Hitech Scientific and Mediquips,person_or_group,14,4,2016-08-31,2018-06-14,2024-03-28,10,85,11.8,2,6
+570,"National Aluminium Company Limited,NALCO",3228,SAMUDERA SHIPPING LINE (INDIA) PVT.LTD,company,14,4,2012-10-16,2014-03-01,2017-01-19,8,43,18.6,1,5
+443,Institute of Secretariat Training and Management,75603,UNITED TRAVEL SERVICE,trade_name,13,3,2017-02-16,2018-03-21,2026-10-17,10,24,41.7,1,4
+806,Sikkim University,28326,Bharati Chemical & Scientific Works,trade_name,13,4,2016-08-31,2018-06-14,2024-03-28,9,85,10.6,2,8
+49,Assam Rifles - MHA,25814,FC TecNrgy Pvt. Ltd.,company,12,4,2014-11-20,2016-11-23,2019-09-02,7,24,29.2,0,3
+659,National Institute of Technology Silchar,148323,NOSRUL ALAM MAZUMDER,person_or_group,12,2,2023-08-31,2025-06-17,2026-08-21,11,110,10.0,0,22
+591,National Council for Cement and Building Materials,33764,FERROTEK EQUIPMENTS,person_or_group,12,3,2015-11-18,2018-09-29,2026-10-27,8,62,12.9,2,12
+816,Sports Authority of India,1692,VATS SPORTS,person_or_group,12,5,2016-06-20,2017-10-23,2021-11-08,6,24,25.0,0,9
+591,National Council for Cement and Building Materials,9966,Hydraulic and Engineering Instrument,trade_name,12,4,2015-11-18,2018-07-24,2026-10-17,10,76,13.2,2,43
+49,Assam Rifles - MHA,46072,M/S Leimarel Sidabi,person_or_group,11,3,2014-11-20,2019-05-17,2023-01-06,6,20,30.0,0,9
+398,Indian institute of Technology - Dharwad,153727,SANA ELECTRICALS,trade_name,11,3,2023-07-28,2024-09-04,2026-03-20,7,49,14.3,3,4
+59,Banaras Hindu University,141728,MUNNA LAL YADAV,person_or_group,11,3,2014-01-03,2023-09-22,2025-01-08,9,64,14.1,1,5
+225,"DG, Indo-Tibetan Border Police Force",82555,JAI DURGE TRADING CO.,trade_name,11,3,2012-12-06,2024-09-15,2026-09-14,9,77,11.7,1,46
+207,Department of Revenue,130375,INTERIOR DECCOR,person_or_group,11,2,2015-08-01,2025-11-07,2026-09-18,11,105,10.5,0,3
+203,Department of Pharmaceuticals,29022,GENESIS BIO SOLUTIONS,trade_name,10,2,2018-10-15,2021-07-15,2026-01-28,9,55,16.4,0,19
+160,Delhi Development Authority,5566,R. K Chauhan,person_or_group,10,2,2014-03-11,2018-06-28,2019-06-10,10,99,10.1,0,799
+433,"Inland Waterways Authority of India,MoS",137899,A C ROY SHIPBUILDERS PRIVATE LIMITED,company,10,4,2013-03-22,2022-08-19,2025-11-10,6,35,17.1,0,6
+647,National Institute of Technology Durgapur,88123,REVERSE ENGINEERING,trade_name,10,1,2018-02-16,2019-02-25,2019-04-23,10,57,17.5,0,15
+334,Indian Air Force,38102,Ashirwad Trading Company,trade_name,10,4,2015-09-23,2017-11-01,2020-11-28,6,22,27.3,1,8
+223,"DG,BSF,MHA",12375,UNIVERSAL ELECTRICAL and ELECTRONICS CO,trade_name,9,1,2013-02-21,2024-11-01,2024-11-01,9,79,11.4,1,9
+14,All India Institute of Medical Science-Nagpur,85106,VINAYAK MEDICAL AGENCIES,trade_name,9,5,2019-11-16,2021-05-21,2026-10-22,6,41,14.6,0,7
+162,Delhi Milk Scheme,82286,Narayan Enterprises,trade_name,9,2,2014-01-20,2022-05-23,2023-03-01,9,88,10.2,0,11
+168,Department of Agriculture and Cooperation,2119,GA DIGITAL WEB WORD PVT. LTD.,company,9,1,2013-07-15,2017-04-01,2017-04-01,9,69,13.0,1,11
+189,"Department of Health, North East Section,MHFW",11727,M/s The Pharma Stockist,trade_name,9,4,2014-03-19,2017-12-01,2020-12-22,6,22,27.3,0,12
+225,"DG, Indo-Tibetan Border Police Force",132409,ADVANCED WEAPONS AND EQUIPMENT INDIA LIMITED,needs_context,9,3,2012-12-06,2024-08-13,2026-10-26,8,68,11.8,1,6
+390,Indian Institute of Science Education and Research - Kolkata,9872,Eppendorf India Limited,company,9,3,2015-07-31,2016-11-30,2019-03-26,7,69,10.1,0,3
+831,Tezpur University,148773,BHHARUNDIA CONSTRUCTION,trade_name,9,1,2018-12-13,2024-03-28,2024-04-24,9,53,17.0,2,27
+49,Assam Rifles - MHA,141371,M/s L Kiranjoy Singh,person_or_group,8,2,2014-11-20,2023-12-13,2024-03-21,8,80,10.0,1,26
+682,National Project Implementation Unit - World Bank Tenders,2739,N H COSTRUCTION,person_or_group,8,2,2020-11-11,2025-07-04,2026-10-05,6,52,11.5,1,3
+325,IHQ of MoD (Army)-(OSCC),82077,SUMAN CONTROLS PVT LTD,company,8,1,2014-05-17,2020-01-20,2020-01-22,8,42,19.0,0,12
+751,Postgraduate Institute of Medical and Education and Research Chandigarh,517,RAHUL ENTERPRISES,trade_name,8,2,2020-08-21,2025-08-14,2026-03-03,8,35,22.9,0,14
+298,Government of Andhra Pradesh,3265,sri sai constructions,trade_name,8,2,2018-11-14,2021-04-06,2023-01-27,7,35,20.0,0,4
+233,"Directorate General Health Services,MHFW",5926,Ratan Medical Store,trade_name,8,3,2013-11-13,2016-12-16,2026-10-16,7,23,30.4,1,11
+229,"DG Sashastra Seema Bal,MHA",127405,U K G Enterprises,trade_name,8,2,2013-12-20,2025-02-14,2026-07-30,7,51,13.7,1,49
+831,Tezpur University,139172,PARBIN SIDDIKI,person_or_group,8,3,2018-12-13,2024-03-28,2026-05-16,7,53,13.2,2,12
+168,Department of Agriculture and Cooperation,49089,MP TECHNICAL SERVICES,trade_name,8,4,2013-07-15,2017-12-29,2020-02-01,6,40,15.0,1,3
+398,Indian institute of Technology - Dharwad,153728,SHRI SOMALINGESHWARA ELECTRICALS,trade_name,7,3,2023-07-28,2024-10-14,2026-03-19,6,44,13.6,3,6
+649,National Institute of Technology Hamirpur,122245,Jia Construction,trade_name,7,2,2017-04-06,2023-03-24,2024-07-15,6,35,17.1,1,8
+321,Hindustan Steelworks Construction Limited,4925,M.P.KHAITAN,person_or_group,7,3,2014-09-12,2015-10-09,2017-02-22,6,36,16.7,1,6
+302,Government of India Stationery Office,8353,EDP FORMS PVT LTD,company,7,1,2012-10-17,2015-02-06,2015-02-06,7,23,30.4,0,7
+845,The State Trading Corporation of India Ltd,45270,CHRISTY FRIEDGRAM INDUSTRY,trade_name,7,2,2015-07-07,2018-03-16,2026-10-17,6,31,19.4,0,4
+229,"DG Sashastra Seema Bal,MHA",45175,JUGAL BARUAH,person_or_group,7,1,2013-12-20,2025-05-05,2025-11-17,7,54,13.0,1,34
+579,National Centre for Antarctic and Ocean Research,87079,NIRVANA IMPEX,person_or_group,7,1,2017-01-05,2019-01-30,2019-01-31,7,51,13.7,1,7
+59,Banaras Hindu University,126202,G.P. CONSTRUCTION,trade_name,7,2,2014-01-03,2023-05-15,2026-08-31,6,54,11.1,1,7
+433,"Inland Waterways Authority of India,MoS",18128,M/S B.K. ASSOCIATES,trade_name,7,2,2013-03-22,2024-08-13,2025-03-07,7,47,14.9,1,6
+410,Indian Institute of Technology Patna,2261,SONA ENTERPRISES,trade_name,7,1,2019-10-10,2022-05-31,2022-06-28,7,44,15.9,0,9
+594,National Council of Educational Research and Training,2548,QUALITY INDUSTRIAL CORPORATION,trade_name,7,1,2017-03-28,2019-08-06,2019-08-06,7,11,63.6,0,8
+302,Government of India Stationery Office,8348,Ashoka Traders,trade_name,6,1,2012-10-17,2014-07-02,2014-12-16,6,23,26.1,0,5
+39,Andaman Lakshadweep Harbour Works,81025,M. RAVI,person_or_group,6,2,2020-05-05,2021-08-03,2022-06-29,6,54,11.1,0,36
+248,Directorate of Construction Services and Estate Management,114658,SAMARTH ELECTRIC,person_or_group,6,2,2021-07-20,2023-04-17,2024-02-06,6,12,50.0,0,3
+334,Indian Air Force,37242,VINEET ENTERPRISES,trade_name,6,1,2015-09-23,2018-09-02,2018-09-05,6,15,40.0,0,34
+649,National Institute of Technology Hamirpur,31840,Star Builders,trade_name,6,1,2017-04-06,2023-03-20,2023-04-26,6,41,14.6,1,8
+433,"Inland Waterways Authority of India,MoS",34792,M/S ANJAN KUMAR GHOSH,person_or_group,6,2,2013-03-22,2018-12-05,2019-11-30,6,52,11.5,0,7
+326,IHQ of MOD(Navy),42352,mukesh trading co,trade_name,6,1,2016-02-23,2018-04-03,2018-06-01,6,53,11.3,0,39
+229,"DG Sashastra Seema Bal,MHA",120408,SHYAM PATIAL GOVT CONTRACTOR,trade_name,6,2,2013-12-20,2021-07-29,2022-06-16,6,47,12.8,0,3
+831,Tezpur University,105546,MANOJ KUMAR DEKA,person_or_group,6,1,2018-12-13,2024-03-28,2024-04-24,6,53,11.3,2,20
+433,"Inland Waterways Authority of India,MoS",154646,THE SHALIMAR WORKS (1980) LTD.,company,6,2,2013-03-22,2024-09-07,2025-08-11,6,37,16.2,1,2
+321,Hindustan Steelworks Construction Limited,17892,Shapoorji Pallonji And Company Private Limited,company,6,1,2014-09-12,2015-09-15,2015-10-16,6,38,15.8,1,7
+128,Central Water Commission- DoWR RD and GR,122621,VIKAS MISHRA,person_or_group,6,2,2019-09-11,2021-12-27,2022-02-05,6,30,20.0,0,5
+398,Indian institute of Technology - Dharwad,153731,SHRAVANI CONSTRUCTION,trade_name,6,2,2023-07-28,2024-10-10,2025-05-08,6,47,12.8,3,4
