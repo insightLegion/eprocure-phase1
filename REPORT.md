@@ -86,7 +86,7 @@ Files: `sql/04_deviation.sql`, `results/q3_*.csv`. Unit: one pair of buyer and b
   The buyer must still award (10 awards or more after the last win). The bidder must have 3 wins or more in its last year.
 - Rule "started": first win at least 365 days after the first award of the buyer. Then 6 wins or more in 365 days, and 10 % or more of the buyer's awards.
 - Result "stopped": 3,195 private pairs (1,763 with 10 wins or more).
-  Most come from one buyer-wide change. IHQ of MoD (Army)-(OSCC) had 1,820 pairs end in 2019.
+  Most come from one buyer-wide change. IHQ of MoD (Army)-(OSCC) had about 1,820 pairs end in 2019.
 - To remove buyer-wide changes, the file has the column `other_pairs_stopped_same_year`.
   With 3 or fewer other pairs in the same year, 202 pairs with 10 wins or more stand out (47 company class).
   Of these 202, 171 kept bidding at the buyer after the last win. 31 stopped bidding.
