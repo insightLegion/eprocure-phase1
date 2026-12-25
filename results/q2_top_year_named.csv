@@ -1,0 +1,355 @@
+bidder_id,bidder_name,class,yr,wins,buyers,awarded_value_single,rank,needs_context
+878,VILLURI JEEVAN VIKAS-Seaways Shipping and Logistics Limited,company,2012,7,1,2477755,1,f
+705,SANJAY BASAK-TLPL SHIPPING AND LOGISTICS PVT. LTD.,company,2012,6,1,3392317,2,f
+706,SOMANATHAN VASUDAVAN-SAMUDERA SHIPPING LINE (INDIA) PVT.LTD,company,2012,5,1,15221969,3,f
+698,Dhirendra Kumar-Seaways Shipping and Logistics Limited,company,2012,4,1,1228923,4,f
+745,Birendra Gupta/ Rajiv Gupta-b dayal and company private limited,company,2012,3,1,1235250,5,f
+879,DASARI KRISHNA PRASAD-FOCUS TRANS TECH SHIPPING PVT LTD,company,2012,2,1,,6,f
+655,M. BIREN SINGH-M BIREN SINGH,person_or_group,2012,2,1,3726262,7,f
+630,Sanjay Chokhani-Sunshine Overseas Pvt Ltd,company,2012,2,1,260286809,8,f
+687,A D Qureshi-Ashoka Paper Products,person_or_group,2012,2,1,1970000,9,f
+802,ANIL GOYAL-Goyal Stationers,person_or_group,2012,2,1,26889,10,f
+652,Yumnam Sunil Singh-Yumnam Sunil Singh,person_or_group,2012,2,1,6856862,11,f
+704,RANA CHAKRABORTY-PAREKH MARINE AGENCIES PVT LTD,company,2012,2,1,,12,f
+882,AYUB KHAN-WIN SHIP MARINE LOGISTICS PVT LTD,company,2012,2,1,1750845,13,f
+656,md Nashir Shah-Nashir,person_or_group,2012,2,1,39197243,14,f
+675,Naorem Jugeshwor Singh-Naorem Jugeshwor,person_or_group,2012,1,1,2801460,15,f
+705,SANJAY BASAK-TLPL SHIPPING AND LOGISTICS PVT. LTD.,company,2013,18,1,16860293,1,f
+878,VILLURI JEEVAN VIKAS-Seaways Shipping and Logistics Limited,company,2013,15,1,9023912,2,f
+882,AYUB KHAN-WIN SHIP MARINE LOGISTICS PVT LTD,company,2013,12,1,9772890,3,f
+879,DASARI KRISHNA PRASAD-FOCUS TRANS TECH SHIPPING PVT LTD,company,2013,12,1,6190839,4,f
+923,DEVENDRA PATEL-OMPRAKESH PATEL,person_or_group,2013,11,1,60665631,5,f
+745,Birendra Gupta/ Rajiv Gupta-b dayal and company private limited,company,2013,9,1,6007360,6,f
+3308,UTTAM PAL-PAL ASSOCIATES,trade_name,2013,9,1,58284889,7,f
+704,RANA CHAKRABORTY-PAREKH MARINE AGENCIES PVT LTD,company,2013,9,1,7355294,8,f
+3294,Amarjeet Singh-M/S Anupam Construction Co,trade_name,2013,9,1,99373178,9,f
+706,SOMANATHAN VASUDAVAN-SAMUDERA SHIPPING LINE (INDIA) PVT.LTD,company,2013,8,1,7495189,10,f
+36,Gawaldass Mehta-BRIJ CONSTRUCTION AND ENGINEERS,trade_name,2013,7,1,217513029,11,f
+925,SEEMA ANAND-ANAND CONSTRUCTION COMPANY,trade_name,2013,7,1,43459478,12,f
+11,Rajesh Sharma-R S Trade and Agency Pvt Ltd,company,2013,7,1,21863774,13,f
+929,HARUN JOYA-HI-TECK,person_or_group,2013,6,1,182753824,14,f
+4122,RITESH SHARMA CONTRACTOR,trade_name,2013,6,1,29448561,15,f
+1288,NSIC Ltd,needs_context,2013,1,1,5779700,1,t
+2245,HCL INFOSYSTEMS LTD,needs_context,2013,1,1,556102,2,t
+3783,JAY ENTERPRISES,trade_name,2014,43,1,2379606,1,f
+3782,AJANTA TOOLS AND HARDWARE CENTRE,trade_name,2014,39,1,2965876,2,f
+9853,Shakti Bhog Foods Limited,company,2014,32,1,520083902,3,f
+9856,M/S AMAR ROLLER FLOUR MILLS,trade_name,2014,28,1,4764338850,4,f
+12309,RASIKLAL AND COMPANY,trade_name,2014,27,1,2727814,5,f
+9857,B.P.FOOD PRODUCTS PVT. LTD.,company,2014,24,1,278630577,6,f
+3008,Jallan Transport Company,trade_name,2014,20,1,85827623,7,f
+9860,ANKIT INDIA LIMITED,company,2014,19,1,298694277,8,f
+3768,Sanghvi Pipe Fitting and Engg,person_or_group,2014,19,1,6622651,9,f
+3750,RIDHI SIDDHI STEEL CORPORATION,trade_name,2014,18,1,3893838,10,f
+3762,Amol Steel Corporation,trade_name,2014,16,1,2485882,11,f
+12311,STORES TRADINGCO,trade_name,2014,15,1,4312424,12,f
+7707,M.S. FITTINGS MFG CO PVT LTD.,company,2014,14,1,,13,f
+3959,Surender Kumar,person_or_group,2014,14,1,18923029,14,f
+3221,Seaways Shipping and Logistics Limited,company,2014,14,1,19393064,15,f
+1288,NSIC Ltd,needs_context,2014,3,2,43370075,1,t
+2379,THE NSIC LTD,needs_context,2014,2,1,6701450,2,t
+8032,Bharat Heavy Electricals Limited,needs_context,2014,2,1,2375100,3,t
+12387,RCF Co-operative con. society,needs_context,2014,1,1,5425,4,t
+567,BHARAT ELECTRONICS LIMITED,needs_context,2014,1,1,,5,t
+2176,SOURAV MODAK-HCL INFOSYSTEMS LTD,needs_context,2014,1,1,155168,6,t
+8259,BHEL Heavy Plate and Vessels Plant,needs_context,2014,1,1,4470493,7,t
+19602,raghav enterprises,trade_name,2015,77,1,26067668,1,f
+10954,V K TRADERS,trade_name,2015,68,1,30817491,2,f
+10061,M/S BHUPENDRA TRADING COMPANY,trade_name,2015,66,2,53990768,3,f
+3783,JAY ENTERPRISES,trade_name,2015,65,1,5624710,4,f
+9857,B.P.FOOD PRODUCTS PVT. LTD.,company,2015,53,1,702162960,5,f
+19260,SMK Petrochemicals India Pvt. ltd.,company,2015,45,1,49408474,6,f
+19685,M/S KHURSHEED TRADERS,trade_name,2015,40,1,37853846,7,f
+19434,CONTINENTAL MILKOSE (INDIA) LTD.,company,2015,38,1,28933516,8,f
+9856,M/S AMAR ROLLER FLOUR MILLS,trade_name,2015,36,1,733934198,9,f
+19354,ARVIND AND SONS,trade_name,2015,35,1,4661493,10,f
+9513,AJAY TRADING COMPANY,trade_name,2015,32,1,29009878,11,f
+19677,agro impex,person_or_group,2015,31,1,44068490,12,f
+20270,P A SALES CORPORATION,trade_name,2015,31,1,26090595,13,f
+19662,sanyam enterprises,trade_name,2015,29,1,15884917,14,f
+19345,GANESH GRAINS LIMITED,company,2015,28,1,456343106,15,f
+7158,Indian Oil Corporation Ltd.,needs_context,2015,18,2,61824133,1,t
+19906,BHARAT PETROLEUM CORPN. LTD.,needs_context,2015,5,1,3129060,2,t
+17803,BHARAT HEAVY ELECTRICAL LTD,needs_context,2015,3,1,4673100,3,t
+7157,Hindustan Petroleum Corporation Ltd,needs_context,2015,3,1,1621799,4,t
+4180,BEML LTD,needs_context,2015,3,3,25486137,5,t
+12387,RCF Co-operative con. society,needs_context,2015,3,1,236511,6,t
+7156,Bharat Petroleum Corporation Ltd,needs_context,2015,2,1,,7,t
+567,BHARAT ELECTRONICS LIMITED,needs_context,2015,2,2,170754853,8,t
+2421,"THE NATIONAL SMALL INDUSTRIES CORPORATION LTD., B. O.- KOLKATA",needs_context,2015,1,1,1568369,9,t
+1288,NSIC Ltd,needs_context,2015,1,1,1023750,10,t
+3783,JAY ENTERPRISES,trade_name,2016,166,1,11897877,1,f
+19922,Ramniwas Agarwal (HUF),person_or_group,2016,109,1,113449953,2,f
+20270,P A SALES CORPORATION,trade_name,2016,89,1,54830369,3,f
+12650,Jyotsna Enterprises,trade_name,2016,70,1,167513911,4,f
+10061,M/S BHUPENDRA TRADING COMPANY,trade_name,2016,69,2,85541271,5,f
+19260,SMK Petrochemicals India Pvt. ltd.,company,2016,66,1,25737918,6,f
+12451,KRISHNA ENTERPRISES,trade_name,2016,62,4,22816406,7,f
+20285,SMPL Life Sciences,trade_name,2016,59,1,18741140,8,f
+3625,HINDUSTAN SALES AGENCY,trade_name,2016,58,1,8796694,9,f
+44429,Unity Enterprises,trade_name,2016,58,1,4200450,10,f
+3008,Jallan Transport Company,trade_name,2016,56,1,365417708,11,f
+21375,B L AGRO OILS LIMITED,company,2016,56,2,149379235,12,f
+9513,AJAY TRADING COMPANY,trade_name,2016,55,1,68581284,13,f
+14699,S.K. Traders,trade_name,2016,52,2,41966935,14,f
+20397,SRI SAI AGENCIES,trade_name,2016,52,1,44620,15,f
+4180,BEML LTD,needs_context,2016,20,4,191697207,1,t
+567,BHARAT ELECTRONICS LIMITED,needs_context,2016,8,5,536841362,2,t
+37603,THE STATE TRADING CORPORATION OF INDIA LIMITED,needs_context,2016,8,1,404954450,3,t
+8032,Bharat Heavy Electricals Limited,needs_context,2016,7,2,37888774,4,t
+7158,Indian Oil Corporation Ltd.,needs_context,2016,6,3,8948167,5,t
+17803,BHARAT HEAVY ELECTRICAL LTD,needs_context,2016,5,1,16449039,6,t
+17738,BHEL,needs_context,2016,4,2,79779268,7,t
+22228,Bharat Electronics Ltd. Unit Kotdwara,needs_context,2016,3,2,94868583,8,t
+7157,Hindustan Petroleum Corporation Ltd,needs_context,2016,2,1,2184000,9,t
+14558,"Bharat ELectronics Ltd, Bangalore",needs_context,2016,2,1,230360333,10,t
+20397,SRI SAI AGENCIES,trade_name,2017,173,1,2021045,1,f
+3783,JAY ENTERPRISES,trade_name,2017,147,1,12571142,2,f
+20285,SMPL Life Sciences,trade_name,2017,123,1,26878075,3,f
+37014,om medicos,trade_name,2017,121,1,891454,4,f
+20500,New Life Medicos,trade_name,2017,119,1,461807,5,f
+20043,JSB PHARMACEUTICALS,trade_name,2017,109,1,1297347,6,f
+44429,Unity Enterprises,trade_name,2017,109,1,8387629,7,f
+29661,SIYA AGENCIES,trade_name,2017,104,2,422704,8,f
+38890,Sandeep pharmaceuticals,trade_name,2017,100,1,2704669,9,f
+36416,FLORENCE INDIA,trade_name,2017,96,1,14035216,10,f
+19922,Ramniwas Agarwal (HUF),person_or_group,2017,95,1,188986731,11,f
+59171,BHAIRUNATH MEDICAL AGENCY,trade_name,2017,91,1,2354856,12,f
+15387,Vandana Medico Traders,trade_name,2017,88,1,828764,13,f
+36438,HOSPITAL CARE COMPANY,trade_name,2017,85,1,,14,f
+4755,KUMAR AND BROTHERS,trade_name,2017,85,2,106655648,15,f
+4180,BEML LTD,needs_context,2017,29,5,4183545957,1,t
+567,BHARAT ELECTRONICS LIMITED,needs_context,2017,21,7,1104864539,2,t
+7158,Indian Oil Corporation Ltd.,needs_context,2017,16,7,175308934,3,t
+17738,BHEL,needs_context,2017,12,3,55462365,4,t
+8032,Bharat Heavy Electricals Limited,needs_context,2017,8,2,95465475,5,t
+12387,RCF Co-operative con. society,needs_context,2017,6,1,377450,6,t
+12886,Power Grid Corporation of India Ltd.,needs_context,2017,3,2,10509229,7,t
+17803,BHARAT HEAVY ELECTRICAL LTD,needs_context,2017,3,1,4785800,8,t
+32938,HINDUSTAN AERONAUTICS LIMITED,needs_context,2017,3,1,15794086,9,t
+25767,MISHRA DHATU NIGAM LTD,needs_context,2017,2,2,162418853,10,t
+59171,BHAIRUNATH MEDICAL AGENCY,trade_name,2018,339,1,13142767,1,f
+37826,GOYAL MEDICAL AND GENERAL AGENCY,trade_name,2018,258,1,2695918,2,f
+36532,JATIN PHARMA,trade_name,2018,243,1,3972693,3,f
+19816,JAIPUR AGENCIES,trade_name,2018,234,1,14432771,4,f
+59472,Mangal Pharma Distributors,trade_name,2018,210,1,5541590,5,f
+20285,SMPL Life Sciences,trade_name,2018,200,1,7311858,6,f
+3783,JAY ENTERPRISES,trade_name,2018,188,1,11117739,7,f
+20397,SRI SAI AGENCIES,trade_name,2018,180,1,574694,8,f
+36725,ARORA BROTHERS MEDILINKERS,trade_name,2018,141,1,,9,f
+20356,sunita medical and provision store,trade_name,2018,139,1,2218837,10,f
+37799,The Milk Producer Cooperative Marketing and Processing Ltd,company,2018,131,1,101954117,11,f
+36441,Sai Kirpa Surgical,trade_name,2018,127,1,2330115,12,f
+36666,TARA MEDICOS PVT. LTD.,company,2018,113,1,671179,13,f
+20043,JSB PHARMACEUTICALS,trade_name,2018,107,1,489857,14,f
+15382,M.K.Brothers,trade_name,2018,102,1,670159,15,f
+4180,BEML LTD,needs_context,2018,93,6,7060533325,1,t
+12387,RCF Co-operative con. society,needs_context,2018,31,1,2796231,2,t
+567,BHARAT ELECTRONICS LIMITED,needs_context,2018,20,7,1278544950,3,t
+17738,BHEL,needs_context,2018,18,3,36512530,4,t
+25767,MISHRA DHATU NIGAM LTD,needs_context,2018,6,2,13638475,5,t
+22228,Bharat Electronics Ltd. Unit Kotdwara,needs_context,2018,6,4,308914252,6,t
+8032,Bharat Heavy Electricals Limited,needs_context,2018,5,3,46734512,7,t
+16541,BHARAT SANCHAR NIGAM LIMITED,needs_context,2018,5,4,2792173,8,t
+28921,HMT MACHINE TOOLS LIMITED,needs_context,2018,5,4,17547668,9,t
+7158,Indian Oil Corporation Ltd.,needs_context,2018,5,4,41309684,10,t
+36468,ARIHANT MEDITECH,person_or_group,2019,127,1,65676430,1,f
+3783,JAY ENTERPRISES,trade_name,2019,104,1,7067793,2,f
+36466,SHREEPAL MEDICALS,trade_name,2019,101,1,49588767,3,f
+5961,PRAKASH MEDICOS,trade_name,2019,96,1,6395141,4,f
+20285,SMPL Life Sciences,trade_name,2019,89,1,9170202,5,f
+38220,KALINGA MOTORS,trade_name,2019,76,1,3062745,6,f
+20397,SRI SAI AGENCIES,trade_name,2019,75,1,4238780,7,f
+15863,Shri vinayak pharma,trade_name,2019,67,1,5310746,8,f
+36464,Maharashtra Surgical House,trade_name,2019,66,1,16891349,9,f
+36467,AMBICA DRUG HOUSE,trade_name,2019,46,1,5616532,10,f
+9872,Eppendorf India Limited,company,2019,46,15,17402038,11,f
+37098,Rathod Trading Company,trade_name,2019,45,1,44817450,12,f
+12650,Jyotsna Enterprises,trade_name,2019,44,1,149729946,13,f
+20500,New Life Medicos,trade_name,2019,43,1,,14,f
+38611,BARUA BROTHERS,trade_name,2019,42,1,81952,15,f
+567,BHARAT ELECTRONICS LIMITED,needs_context,2019,22,6,1194541935,1,t
+4180,BEML LTD,needs_context,2019,16,4,7468124891,2,t
+17738,BHEL,needs_context,2019,10,3,304062699,3,t
+8032,Bharat Heavy Electricals Limited,needs_context,2019,8,3,127918013,4,t
+7158,Indian Oil Corporation Ltd.,needs_context,2019,4,3,6838201,5,t
+17803,BHARAT HEAVY ELECTRICAL LTD,needs_context,2019,4,1,5373100,6,t
+25767,MISHRA DHATU NIGAM LTD,needs_context,2019,3,1,20767067,7,t
+16541,BHARAT SANCHAR NIGAM LIMITED,needs_context,2019,3,2,3309228,8,t
+22228,Bharat Electronics Ltd. Unit Kotdwara,needs_context,2019,2,2,247416181,9,t
+7156,Bharat Petroleum Corporation Ltd,needs_context,2019,2,2,4586293,10,t
+44429,Unity Enterprises,trade_name,2020,37,1,7085588,1,f
+9872,Eppendorf India Limited,company,2020,33,12,12179691,2,f
+27500,Oriental Integrated Facility Management Pvt. Ltd.,company,2020,27,12,121136113,3,f
+12650,Jyotsna Enterprises,trade_name,2020,24,1,158895326,4,f
+10702,M/S R.V.ELECTRICAL ENTERPRISES PRIVATE LTD.,company,2020,24,1,1056194,5,f
+5357,M/s Satyam Enterprises,trade_name,2020,23,1,4133370,6,f
+12405,Metal Craft Enterprises,trade_name,2020,23,1,23174412,7,f
+3783,JAY ENTERPRISES,trade_name,2020,23,1,3686909,8,f
+26673,Biswajit Datta Choudhury,person_or_group,2020,22,1,6315993,9,f
+13962,PRASUN SAHA,person_or_group,2020,22,1,15755025,10,f
+23857,S.K Sales Company,trade_name,2020,22,3,32437303,11,f
+9908,AIMIL LIMITED,company,2020,21,18,30014305,12,f
+8476,Kuldeep Singh,person_or_group,2020,20,3,90038182,13,f
+14011,VICTOR ENTERPRISE,trade_name,2020,19,1,15023431,14,f
+13198,GUPTA AUTO DEALERS,trade_name,2020,18,1,1685140,15,f
+567,BHARAT ELECTRONICS LIMITED,needs_context,2020,15,5,358468524,1,t
+8032,Bharat Heavy Electricals Limited,needs_context,2020,11,1,1621981594,2,t
+4180,BEML LTD,needs_context,2020,10,3,31434218,3,t
+17738,BHEL,needs_context,2020,6,3,13372074800,4,t
+22228,Bharat Electronics Ltd. Unit Kotdwara,needs_context,2020,4,2,62827609,5,t
+7158,Indian Oil Corporation Ltd.,needs_context,2020,4,3,33058188,6,t
+16541,BHARAT SANCHAR NIGAM LIMITED,needs_context,2020,3,3,5681180,7,t
+32938,HINDUSTAN AERONAUTICS LIMITED,needs_context,2020,3,1,124105620,8,t
+7156,Bharat Petroleum Corporation Ltd,needs_context,2020,3,1,390932,9,t
+12886,Power Grid Corporation of India Ltd.,needs_context,2020,2,2,2811184,10,t
+9908,AIMIL LIMITED,company,2021,41,21,126105045,1,f
+23857,S.K Sales Company,trade_name,2021,28,1,50056440,2,f
+12405,Metal Craft Enterprises,trade_name,2021,28,1,31432750,3,f
+12650,Jyotsna Enterprises,trade_name,2021,24,1,30675933,4,f
+12451,KRISHNA ENTERPRISES,trade_name,2021,24,1,25650306,5,f
+36234,M/s United International,trade_name,2021,21,1,38344481,6,f
+46177,M/S VIRENDRA KUMAR JAIN,person_or_group,2021,21,1,28672879,7,f
+44429,Unity Enterprises,trade_name,2021,20,1,5973778,8,f
+9872,Eppendorf India Limited,company,2021,19,8,9791249,9,f
+49660,Universal Biotechnology,person_or_group,2021,17,2,1550110,10,f
+3783,JAY ENTERPRISES,trade_name,2021,17,1,2404297,11,f
+98976,M/s Jay Mata Di Enterprises,trade_name,2021,16,1,29771880,12,f
+25717,SHREYA TYRADERS,person_or_group,2021,16,2,6969998,13,f
+46147,Sri Shivanagoud S Yalwar,person_or_group,2021,16,1,12500424,14,f
+28146,Krishna Rao Madugula,person_or_group,2021,14,1,14550803,15,f
+17738,BHEL,needs_context,2021,8,2,1230150280,1,t
+8032,Bharat Heavy Electricals Limited,needs_context,2021,6,2,292019802,2,t
+567,BHARAT ELECTRONICS LIMITED,needs_context,2021,4,1,370616391,3,t
+4180,BEML LTD,needs_context,2021,4,3,1937589,4,t
+28921,HMT MACHINE TOOLS LIMITED,needs_context,2021,3,2,15913140,5,t
+7156,Bharat Petroleum Corporation Ltd,needs_context,2021,2,1,552554,6,t
+103756,NTPC Limited,needs_context,2021,1,1,2600000,7,t
+109821,Escorts Ltd Railway Equipment Division,needs_context,2021,1,1,622766435,8,t
+32938,HINDUSTAN AERONAUTICS LIMITED,needs_context,2021,1,1,1761083,9,t
+76677,HAL,needs_context,2021,1,1,3832500,10,t
+46177,M/S VIRENDRA KUMAR JAIN,person_or_group,2022,28,1,72993655,1,f
+9908,AIMIL LIMITED,company,2022,22,12,60830428,2,f
+48862,Sujit P. Mate,person_or_group,2022,20,2,19512451,3,f
+48675,shivalaycorporation,trade_name,2022,20,2,6506939,4,f
+21490,Hariom enterprises,trade_name,2022,19,2,70326588,5,f
+107252,M/S AJAY KUMAR CONTRACTOR,trade_name,2022,18,1,8625429,6,f
+46324,Chandrashekar S Yalwar,person_or_group,2022,17,1,42023199,7,f
+93243,MEGAM,person_or_group,2022,16,1,6661442,8,f
+48868,AJAY J THITE,person_or_group,2022,16,2,11428623,9,f
+51187,S R,person_or_group,2022,16,1,23791525,10,f
+46147,Sri Shivanagoud S Yalwar,person_or_group,2022,16,1,40824587,11,f
+28177,Netweb Technologies India Pvt Ltd,company,2022,15,8,18669893,12,f
+90310,Rajendran Contractor,trade_name,2022,15,1,20259271,13,f
+3251,Siemens Ltd.,company,2022,15,5,3772226759,14,f
+34690,Vallooran Constructions,trade_name,2022,15,1,9814687,15,f
+17803,BHARAT HEAVY ELECTRICAL LTD,needs_context,2022,6,1,46436447,1,t
+8032,Bharat Heavy Electricals Limited,needs_context,2022,4,1,1352406775,2,t
+17738,BHEL,needs_context,2022,4,2,45858500,3,t
+7157,Hindustan Petroleum Corporation Ltd,needs_context,2022,3,1,17519740,4,t
+7158,Indian Oil Corporation Ltd.,needs_context,2022,3,2,88563342,5,t
+12387,RCF Co-operative con. society,needs_context,2022,2,1,262385,6,t
+7156,Bharat Petroleum Corporation Ltd,needs_context,2022,2,2,949200,7,t
+567,BHARAT ELECTRONICS LIMITED,needs_context,2022,1,1,9157329,8,t
+22228,Bharat Electronics Ltd. Unit Kotdwara,needs_context,2022,1,1,172092892,9,t
+94739,Ircon International Limited,needs_context,2022,1,1,3372618561,10,t
+20270,P A SALES CORPORATION,trade_name,2023,26,2,41202544,1,f
+107252,M/S AJAY KUMAR CONTRACTOR,trade_name,2023,22,1,9564036,2,f
+44429,Unity Enterprises,trade_name,2023,21,1,9590650,3,f
+90445,M/s PAPPAN ELECTRIC AND GAS WELDING WORKS,trade_name,2023,19,1,45169793,4,f
+10124,Maa Vindhyawasni Enterprises,trade_name,2023,18,1,15418711,5,f
+72156,PARDEEP KUMAR CONTRACTOR AND BUILDERS,trade_name,2023,18,1,16466446,6,f
+46324,Chandrashekar S Yalwar,person_or_group,2023,17,1,53038074,7,f
+883,Agilent Technologies India Pvt. Ltd.,company,2023,16,10,119961326,8,f
+61637,J.F CONSTRUCTION,trade_name,2023,15,1,4087364,9,f
+9908,AIMIL LIMITED,company,2023,15,14,21156680,10,f
+46177,M/S VIRENDRA KUMAR JAIN,person_or_group,2023,14,1,46898853,11,f
+23857,S.K Sales Company,trade_name,2023,14,2,83194240,12,f
+105061,S K Trader,trade_name,2023,14,1,12449154,13,f
+34690,Vallooran Constructions,trade_name,2023,14,1,10252034,14,f
+21789,Pfeiffer Vacuum (India) Private Limited,company,2023,14,6,9674177,15,f
+132406,Munitions India Limited Pune,needs_context,2023,49,6,5244964286,1,t
+122192,Rail Vikas Nigam Limited,needs_context,2023,4,2,40474391882,2,t
+7157,Hindustan Petroleum Corporation Ltd,needs_context,2023,3,2,39689167,3,t
+7158,Indian Oil Corporation Ltd.,needs_context,2023,3,3,23568592,4,t
+17738,BHEL,needs_context,2023,3,2,29805374,5,t
+133057,ORDNANCE FACTORY DUM DUM,needs_context,2023,2,1,73514000,6,t
+22228,Bharat Electronics Ltd. Unit Kotdwara,needs_context,2023,2,2,413199850,7,t
+94739,Ircon International Limited,needs_context,2023,2,1,868000000,8,t
+7156,Bharat Petroleum Corporation Ltd,needs_context,2023,2,2,283483,9,t
+567,BHARAT ELECTRONICS LIMITED,needs_context,2023,2,2,2159920,10,t
+2954,LEOTRONIC SCALES PVT. LTD.,company,2024,29,1,8270490,1,f
+29397,Meera Enterprises,trade_name,2024,27,1,27437875,2,f
+90445,M/s PAPPAN ELECTRIC AND GAS WELDING WORKS,trade_name,2024,24,1,51334708,3,f
+61637,J.F CONSTRUCTION,trade_name,2024,20,1,7908140,4,f
+144757,right weighing systems and services,trade_name,2024,19,1,5598000,5,f
+48675,shivalaycorporation,trade_name,2024,19,1,7259942,6,f
+4391,Hindustan Steelworks Construction Limited,company,2024,19,2,804426281,7,f
+9908,AIMIL LIMITED,company,2024,18,12,59708620,8,f
+40592,RAJ LAXMI SALES AGENCY,trade_name,2024,17,1,21011815,9,f
+20270,P A SALES CORPORATION,trade_name,2024,16,2,48863464,10,f
+126505,M/s AYESHA CONSTRUCTIONS,trade_name,2024,15,1,35346889,11,f
+46125,SINGH BROTHERS,trade_name,2024,15,1,44826700,12,f
+46324,Chandrashekar S Yalwar,person_or_group,2024,15,1,35174647,13,f
+23857,S.K Sales Company,trade_name,2024,15,1,119766746,14,f
+61588,FRENCH ENTERPRISE,trade_name,2024,14,1,12453836,15,f
+132406,Munitions India Limited Pune,needs_context,2024,28,5,4078224599,1,t
+132409,ADVANCED WEAPONS AND EQUIPMENT INDIA LIMITED,needs_context,2024,25,4,1599642990,2,t
+8032,Bharat Heavy Electricals Limited,needs_context,2024,6,3,1332851580,3,t
+7158,Indian Oil Corporation Ltd.,needs_context,2024,4,3,101740320,4,t
+4180,BEML LTD,needs_context,2024,2,2,36576223295,5,t
+3549,BSNL,needs_context,2024,2,2,196000,6,t
+109606,Konkan Railway Corporation Ltd,needs_context,2024,2,1,33611106,7,t
+137796,INDIA OPTEL LIMITED,needs_context,2024,2,2,110904705,8,t
+22228,Bharat Electronics Ltd. Unit Kotdwara,needs_context,2024,2,2,48490920,9,t
+28921,HMT MACHINE TOOLS LIMITED,needs_context,2024,1,1,2731700,10,t
+133041,Komere Manoj Kumar,person_or_group,2025,36,2,389067556,1,f
+61637,J.F CONSTRUCTION,trade_name,2025,31,1,6372339,2,f
+2954,LEOTRONIC SCALES PVT. LTD.,company,2025,22,1,5940220,3,f
+142361,ABHISHEK TIWARI,person_or_group,2025,22,1,94125309,4,f
+143200,AYUB ALI & SONS,trade_name,2025,18,1,954129351,5,f
+9908,AIMIL LIMITED,company,2025,17,12,63997107,6,f
+154761,MOHD ASLAM,person_or_group,2025,16,1,2776662,7,f
+11115,ADITYA ENTERPRISES,trade_name,2025,15,1,16048892,8,f
+15935,D K ENTERPRISES,trade_name,2025,15,1,83199665,9,f
+54475,VIBRANT ENTERPRISES,trade_name,2025,15,2,10634845,10,f
+533,Archana Enterprises,trade_name,2025,15,1,57724890,11,f
+48675,shivalaycorporation,trade_name,2025,14,1,7361593,12,f
+131597,SAURAV KUMAR,person_or_group,2025,13,1,88156296,13,f
+40592,RAJ LAXMI SALES AGENCY,trade_name,2025,13,1,121765258,14,f
+126491,naresh constructions,trade_name,2025,12,1,67501793,15,f
+132409,ADVANCED WEAPONS AND EQUIPMENT INDIA LIMITED,needs_context,2025,16,4,578162679,1,t
+132406,Munitions India Limited Pune,needs_context,2025,15,4,1112555839,2,t
+32702,NBCC INDIA LIMITED,needs_context,2025,3,3,594500005,3,t
+137796,INDIA OPTEL LIMITED,needs_context,2025,3,1,20365613,4,t
+7158,Indian Oil Corporation Ltd.,needs_context,2025,1,1,2730000,5,t
+3549,BSNL,needs_context,2025,1,1,0,6,t
+567,BHARAT ELECTRONICS LIMITED,needs_context,2025,1,1,48852000,7,t
+16541,BHARAT SANCHAR NIGAM LIMITED,needs_context,2025,1,1,,8,t
+8032,Bharat Heavy Electricals Limited,needs_context,2025,1,1,2136134,9,t
+122192,Rail Vikas Nigam Limited,needs_context,2025,1,1,4560621284,10,t
+23857,S.K Sales Company,trade_name,2026,25,1,297329062,1,f
+2954,LEOTRONIC SCALES PVT. LTD.,company,2026,23,1,7903083,2,f
+23824,Rk CONTRACTOR,trade_name,2026,17,1,82214287,3,f
+133041,Komere Manoj Kumar,person_or_group,2026,17,3,114052800,4,f
+23866,PURNAGIRI CONSTRUCTION CO. PVT. LTD.,company,2026,17,1,157045208,5,f
+28591,G.Rajanna,person_or_group,2026,16,1,15933862,6,f
+167970,MY CHOIC ARCHERY PVT. LTD.,company,2026,15,1,45409430,7,f
+9908,AIMIL LIMITED,company,2026,15,13,98874142,8,f
+61637,J.F CONSTRUCTION,trade_name,2026,14,1,6110158,9,f
+29141,PROSYS COMPUTERS,person_or_group,2026,13,1,35110579,10,f
+3783,JAY ENTERPRISES,trade_name,2026,12,1,664237,11,f
+15935,D K ENTERPRISES,trade_name,2026,12,1,13849405,12,f
+132303,SUDEV PODDER,person_or_group,2026,12,1,9531633,13,f
+132301,Engineers Creation,trade_name,2026,12,1,6211845,14,f
+157045,IKBAL BAHAR CHOUDHURY,person_or_group,2026,11,1,42285116,15,f
+132406,Munitions India Limited Pune,needs_context,2026,23,6,4531394209,1,t
+3549,BSNL,needs_context,2026,4,3,245292,2,t
+132409,ADVANCED WEAPONS AND EQUIPMENT INDIA LIMITED,needs_context,2026,4,2,151307373,3,t
+16541,BHARAT SANCHAR NIGAM LIMITED,needs_context,2026,4,4,208256470,4,t
+8032,Bharat Heavy Electricals Limited,needs_context,2026,3,1,46407058,5,t
+4180,BEML LTD,needs_context,2026,3,3,219163206,6,t
+72118,STATE TRADING CORPORATION,needs_context,2026,2,1,630326,7,t
+109606,Konkan Railway Corporation Ltd,needs_context,2026,2,1,1534219080,8,t
+7157,Hindustan Petroleum Corporation Ltd,needs_context,2026,2,2,444058,9,t
+2245,HCL INFOSYSTEMS LTD,needs_context,2026,1,1,392850,10,t

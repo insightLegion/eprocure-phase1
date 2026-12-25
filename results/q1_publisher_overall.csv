@@ -1,0 +1,558 @@
+org_id,org_name,tenders_verified,share_pct,first_yr,last_yr,years_active,awarded_value_sum
+325,IHQ of MoD (Army)-(OSCC),38623,24.3,2014,2026,13,175729467186
+773,Rashtriya Chemicals and Fertilizers Ltd.,12889,8.1,2013,2026,14,45038594936
+159,Defence Research and Development Organisation,8975,5.6,2014,2026,12,406813391809
+708,NHPC Limited,7326,4.6,2013,2026,13,480991674779
+204,Department of Posts,4692,2.9,2013,2026,14,7726399858
+66,Border Roads Organisation,4078,2.6,2012,2026,15,106400975224
+570,"National Aluminium Company Limited,NALCO",3917,2.5,2012,2026,15,58138095197
+285,Food Corporation of India,3805,2.4,2013,2026,14,13769660231842
+46,Archaeological Survey of India,3218,2.0,2015,2026,12,8985148990
+207,Department of Revenue,2912,1.8,2015,2026,12,77774962685
+161,Delhi Metro Rail Corporation Limited,2730,1.7,2015,2026,12,489117756353
+166,Department of Agricultural Research and Education,2496,1.6,2014,2026,12,3480394021
+224,"DG,CRPF,MHA",2444,1.5,2012,2026,15,18902775786
+225,"DG, Indo-Tibetan Border Police Force",2167,1.4,2012,2026,15,19223591757
+62,Bharat Sanchar Nigam Limited,1987,1.2,2012,2026,15,12001174684
+832,THDC India Limited,1922,1.2,2015,2026,12,96970677821
+535,Ministry of Road Transport and Highways,1886,1.2,2015,2026,12,299730657803
+223,"DG,BSF,MHA",1755,1.1,2012,2026,15,16636601235
+164,Delhi University,1721,1.1,2015,2026,12,1957157694
+411,Indian Institute of Technology Roorkee,1543,1.0,2018,2026,9,5962389614
+257,Director-Indian Institute of Technology(IIT Delhi),1388,0.9,2014,2026,9,1879202457
+181,Department of Electronics and Information Technology(DeitY),1360,0.9,2013,2026,14,31996004672
+160,Delhi Development Authority,1066,0.7,2014,2026,13,30876007001
+706,NHDC Ltd.,1062,0.7,2012,2026,15,12572466720
+837,The Fertilisers And Chemicals Travancore Ltd.,1059,0.7,2016,2026,11,6322944482
+59,Banaras Hindu University,1031,0.6,2013,2026,14,3709288408
+321,Hindustan Steelworks Construction Limited,987,0.6,2013,2026,13,62032192271
+595,National Council of Science Museums,981,0.6,2016,2026,11,4673210031
+484,Madras Fertilizers Limited,938,0.6,2014,2026,13,10840290402
+766,Rajasthan Electronics and Instruments Limited,889,0.6,2014,2026,12,186814647
+72,Bridge and Roof Company (India) Limited,858,0.5,2014,2026,13,153485645779
+220,Development Commissioner(MSME),835,0.5,2016,2026,10,10890612574
+258,"Dir. Gen. Defence Estates,HQ",805,0.5,2015,2026,9,3490125644
+522,Ministry of Mines,686,0.4,2014,2026,13,4843417971
+240,Directorate General of Lighthouses and Lightships,678,0.4,2014,2026,13,3864274927
+273,Employees State Insurance Corporation,666,0.4,2015,2026,11,19494766085
+292,Geological Survey of India,657,0.4,2015,2026,12,2730324113
+229,"DG Sashastra Seema Bal,MHA",631,0.4,2013,2026,14,5490579836
+433,"Inland Waterways Authority of India,MoS",625,0.4,2013,2026,14,4758104602
+313,Heavy Water Board,625,0.4,2016,2026,8,1371197661
+49,Assam Rifles - MHA,603,0.4,2013,2026,14,5452302785
+61,Bhabha Atomic Research Centre,596,0.4,2015,2026,9,10885566004
+393,Indian Institute of Science Education and Research - Thiruvananthapuram,583,0.4,2017,2026,10,1313398544
+447,Integrated Defence Staff,576,0.4,2016,2026,9,3148760634
+645,National Institute of Technology Calicut,570,0.4,2017,2026,10,688924500
+126,Central Water and Power Research Station,565,0.4,2017,2026,10,630220249
+459,Jamia Millia Islamia,559,0.4,2016,2026,11,349607190
+336,Indian Coast Guard,515,0.3,2016,2026,7,1353431199
+658,National Institute of Technology Rourkela,510,0.3,2018,2026,9,1779160409
+322,Hindustan Urvarak and Rasayan Limited,508,0.3,2015,2026,10,8972956258
+302,Government of India Stationery Office,488,0.3,2012,2026,10,682912411
+326,IHQ of MOD(Navy),482,0.3,2015,2026,7,2017057367
+275,"Engineers India Limited,MoPNG",476,0.3,2013,2026,14,290344942119
+554,Mormugao Port Authority,441,0.3,2015,2026,11,4601381864
+409,Indian Institute of Technology Mandi,429,0.3,2015,2026,12,1987911898
+347,Indian Institute of Engineering Science and Technology - Shibpur,397,0.2,2015,2026,12,597954657
+162,Delhi Milk Scheme,359,0.2,2013,2026,13,3841562927
+365,Indian Institute of Management Ahmedabad,347,0.2,2016,2026,11,5480459693
+281,Farakka Barrage Project - River Development and Ganga Rejuvenation,345,0.2,2015,2026,12,2550049713
+537,Ministry of Shipping,341,0.2,2012,2026,15,26017195149
+651,National Institute of Technology Karnataka,322,0.2,2020,2026,7,298227601
+291,General Services Organisation (GSO),309,0.2,2022,2026,5,2188788838
+582,National Centre for Earth Science Studies,306,0.2,2015,2026,12,1028233347
+682,National Project Implementation Unit - World Bank Tenders,304,0.2,2020,2026,7,483068416
+638,National Institute of Science Education and Research - Odisha,301,0.2,2019,2026,7,151632858
+128,Central Water Commission- DoWR RD and GR,289,0.2,2016,2026,11,934409572
+821,S. V. National Institute of Technology-Surat,275,0.2,2020,2026,7,417815097
+816,Sports Authority of India,273,0.2,2016,2026,11,1343942338
+423,Indian Statistical Institute - Kolkata,267,0.2,2015,2026,12,302702355
+657,National Institute of Technology Puducherry,267,0.2,2019,2026,8,481159993
+39,Andaman Lakshadweep Harbour Works,261,0.2,2016,2026,9,630282297
+139,Chennai Metro Rail Limited,260,0.2,2017,2026,10,278676413629
+226,"DG,National Security Guard,MHA",250,0.2,2012,2026,14,1900515644
+396,Indian Institute of Technology Bhilai,240,0.2,2017,2026,10,394167117
+397,Indian Institute of Technology(BHU) Varanasi,231,0.1,2015,2026,11,633733445
+394,Indian Institute of Science Education and Research - Tirupati,224,0.1,2019,2026,6,210842868
+751,Postgraduate Institute of Medical and Education and Research Chandigarh,224,0.1,2018,2026,8,401813888
+463,Jawaharlal Nehru University,224,0.1,2016,2026,10,359987206
+189,"Department of Health, North East Section,MHFW",220,0.1,2013,2026,13,1292935767
+410,Indian Institute of Technology Patna,214,0.1,2019,2026,8,755679966
+485,Mahanagar Telephone Nigam Limited,210,0.1,2015,2026,12,774378821
+845,The State Trading Corporation of India Ltd,205,0.1,2015,2026,11,10888597841
+142,Chennai Port Trust,204,0.1,2013,2026,14,6302822638
+403,Indian Institute of Technology Indore,200,0.1,2018,2026,9,439388754
+233,"Directorate General Health Services,MHFW",182,0.1,2013,2026,12,795806551
+392,Indian Institute of Science Education and Research - Pune,181,0.1,2016,2026,10,538910526
+557,Mumbai Port Trust,177,0.1,2016,2026,9,3602025986
+659,National Institute of Technology Silchar,175,0.1,2023,2026,4,282819339
+138,Chenab Valley Power Projects (P) Ltd,170,0.1,2016,2026,11,5008730751
+168,Department of Agriculture and Cooperation,161,0.1,2013,2022,9,4311787108
+404,Indian Institute of Technology(ISM) Dhanbad,156,0.1,2023,2026,4,623433375
+318,Hindustan Organic Chemicals Limited,156,0.1,2017,2026,10,484755963
+634,National Institute of Plant Genome Research,152,0.1,2018,2026,9,1046645271
+352,Indian Institute of Information Technology Allahabad,149,0.1,2019,2026,8,380477527
+399,Indian Institute of Technology Gandhinagar,148,0.1,2018,2026,9,854718743
+171,"Department of Animal Husbandry, Dairying and Fisheries",148,0.1,2016,2026,10,2917467974
+228,"DG of Central Industrial Security Force,MHA",147,0.1,2012,2026,14,3428343911
+407,Indian Institute of Technology Kanpur,146,0.1,2015,2026,7,124499070
+14,All India Institute of Medical Science-Nagpur,146,0.1,2019,2026,8,445305833
+591,National Council for Cement and Building Materials,143,0.1,2015,2026,12,109287354
+390,Indian Institute of Science Education and Research - Kolkata,143,0.1,2015,2026,10,143790511
+216,Department of Telecommunications,139,0.1,2014,2026,10,16884710323
+649,National Institute of Technology Hamirpur,137,0.1,2015,2026,11,168692156
+806,Sikkim University,135,0.1,2016,2026,8,1378011618
+435,Institute for Plasma Research,135,0.1,2021,2026,6,233472688
+99,Central Ground Water Board,134,0.1,2014,2026,12,8268490071
+29,All India Institute of Medical Sciences-Raipur,134,0.1,2017,2026,8,837911598
+623,National Institute of Fashion Technology,134,0.1,2018,2026,7,190373923
+401,Indian Institute of Technology - Hyderabad,131,0.1,2023,2026,4,867988620
+370,Indian Institute of Management Indore,130,0.1,2015,2026,11,4734266227
+426,India Trade Promotion Organisation,126,0.1,2016,2026,11,526867807
+750,Pondicherry University,124,0.1,2019,2026,8,301452057
+413,Indian Institute of Technology Tirupati,123,0.1,2019,2026,8,367417414
+831,Tezpur University,120,0.1,2015,2026,8,250341717
+405,Indian Institute of Technology Jammu,120,0.1,2018,2026,5,331156146
+334,Indian Air Force,119,0.1,2015,2026,9,1057077602
+312,Harish-Chandra Research Institute,119,0.1,2022,2026,5,54233866
+825,Tata Memorial Centre,118,0.1,2019,2026,7,697664033
+256,Directorate of Purchase and Stores,116,0.1,2022,2025,4,58363277
+835,The Braithwaite Burn and Jessop Construction Co. Ltd,116,0.1,2016,2019,4,2310874576
+298,Government of Andhra Pradesh,113,0.1,2018,2026,8,52366466649
+808,S N Bose National Centre For Basic Sciences - DST,112,0.1,2016,2020,5,94203135
+448,Intelligence Bureau - New Delhi,110,0.1,2014,2026,12,605044284
+859,Variable Energy Cyclotron Centre,110,0.1,2021,2026,6,317054626
+248,Directorate of Construction Services and Estate Management,107,0.1,2021,2026,5,1171168695
+703,New Mangalore Port Trust,107,0.1,2017,2026,10,7864707254
+724,Numaligarh Refinery Limited,106,0.1,2021,2026,6,20007948410
+492,Malaviya National Institute of Technology Jaipur,106,0.1,2023,2026,4,126110394
+849,Translational Health Sci. and Tech. Inst. DoBT,104,0.1,2014,2026,13,289351960
+647,National Institute of Technology Durgapur,103,0.1,2017,2026,4,96913342
+664,National Institute of Technology Warangal,102,0.1,2016,2026,7,108049942
+306,Grid Controller of India Limited,99,0.1,2013,2026,12,312208123
+48,Aryabhatta Research Institute of Observational Sciences,99,0.1,2015,2026,9,149240995
+819,Survey of India,99,0.1,2017,2026,10,1010528848
+381,Indian Institute of Management Udaipur,98,0.1,2016,2026,11,746533148
+398,Indian institute of Technology - Dharwad,98,0.1,2023,2026,4,266478667
+338,Indian Council of Forestry Research and Education,97,0.1,2015,2023,8,258093189
+15,All India Institute of Medical Science-New Delhi,96,0.1,2017,2026,8,1095605496
+625,"National Institute of Food Technology, Entrepreneurship and Management, Thanjavur (NIFTEM-T)",95,0.1,2019,2026,4,112769061
+488,Mahatma Gandhi Institute of Medical Sciences,95,0.1,2016,2026,10,111946237
+389,Indian Institute of Science Education and Research Bhopal,94,0.1,2025,2026,2,537871871
+203,Department of Pharmaceuticals,93,0.1,2018,2026,9,491828787
+579,National Centre for Antarctic and Ocean Research,92,0.1,2016,2026,9,159347157
+840,The Institute of Mathematical Sciences,91,0.1,2022,2026,5,256319514
+369,INDIAN INSTITUTE OF MANAGEMENT CALCUTTA,91,0.1,2019,2026,8,208302123
+175,Department of Biotechnology,88,0.1,2017,2026,7,228159427
+132,Centre for Development of Telematics,88,0.1,2019,2026,8,723571545
+643,National Institute of Technology Agartala,86,0.1,2019,2026,6,61903067
+853,Union Public Service Commission,82,0.1,2016,2026,11,1186403876
+71,Brahmaputra Cracker and Polymer Limited,82,0.1,2017,2026,4,4622419548
+184,Department of Fertilisers,82,0.1,2013,2026,11,1156486545
+864,VMMC and Safdarjung Hospital,81,0.1,2017,2026,10,1402856802
+150,Coir Board,80,0.1,2018,2024,7,114356592
+814,"Special Protection Group,Cabinet Secretariat",80,0.1,2013,2026,11,949997031
+797,Sardar Vallabhbhai Patel National Police Academy,79,0.0,2016,2026,9,237592471
+18,All India Institute of Medical Sciences-Bhubaneswar,79,0.0,2023,2026,4,253865160
+450,International Centre For Automotive Technology,79,0.0,2024,2026,3,76158259
+218,Development Commissioner for Handlooms,79,0.0,2016,2026,9,439346258
+400,Indian Institute of Technology Guwahati,76,0.0,2017,2024,6,360732700
+85,Central Agricultural University - Imphal,74,0.0,2017,2026,9,88491019
+615,National Institute of Ayurveda,73,0.0,2020,2026,7,782583985
+127,Central Water and Power Research Station - World Bank Tenders,72,0.0,2019,2026,6,174992611
+340,Indian Council of Medical Research,72,0.0,2016,2026,9,104186473
+107,Central Pollution Control Board,70,0.0,2016,2025,10,215778904
+662,National Institute of Technology Tiruchirappalli,69,0.0,2017,2026,6,90388299
+871,Zoological Survey of India,69,0.0,2017,2026,9,43081956
+77,Bureau of Indian Standards,68,0.0,2017,2026,10,1871424191
+479,LGB Regional Institute of Mental Health,66,0.0,2016,2026,11,236404105
+798,Satyajit Ray Film and Television Institute,65,0.0,2015,2021,7,91064361
+328,IIT BHUBANESWAR,65,0.0,2019,2026,8,203121274
+468,Kolkata Port Trust,64,0.0,2018,2025,6,165044689
+353,Indian Institute of Information Technology Design and Manufacturing Kancheepuram,64,0.0,2023,2026,4,249388410
+255,Directorate of Printing,62,0.0,2016,2021,6,192197148
+722,Nuclear Fuel Complex,61,0.0,2022,2026,5,2002922622
+366,Indian Institute of Management Amritsar,60,0.0,2023,2026,4,85492756
+624,National Institute of Food Technology Entrepreneurship and Management,59,0.0,2017,2026,10,154201605
+575,National Bank for Agriculture and Rural Development (NABARD),59,0.0,2024,2026,3,1866078298
+609,National Institute for Empowerment of Persons with Multiple Disablities,57,0.0,2016,2026,11,68198687
+190,Department of Health Research,57,0.0,2017,2026,8,174616200
+424,India Post Payments Bank Ltd,56,0.0,2017,2026,10,2267055718
+402,Indian Institute of Technology (IIT) Goa,56,0.0,2024,2026,3,101457965
+280,Export Inspection Council,55,0.0,2019,2026,2,107307444
+731,Office of the CAG of India,54,0.0,2018,2026,9,3328385028
+555,Motilal Nehru National Institute of Technology Allahabad,54,0.0,2016,2026,6,77935770
+782,ReserveBank Information technology Pvt Ltd.,54,0.0,2020,2026,7,752755753
+320,Hindustan Salts Limited,53,0.0,2019,2026,8,655479711
+602,National Forensic Sciences University,51,0.0,2023,2026,4,183833944
+667,National Institute of Wind Energy (NIWE),50,0.0,2016,2021,6,330471789
+375,Indian Institute of Management Raipur,49,0.0,2018,2026,7,244219785
+234,Directorate General NDRF,49,0.0,2015,2026,10,266531132
+434,Inland Waterways Authority of India-World Bank Tenders,48,0.0,2018,2025,6,9881184294
+272,Employees Provident Fund Organisation,48,0.0,2019,2026,8,113869398
+511,Ministry of External Affairs,48,0.0,2015,2026,10,409795038
+193,Department of Industrial Policy and Promotion,48,0.0,2014,2026,10,1822813244
+443,Institute of Secretariat Training and Management,48,0.0,2016,2026,6,42227529
+753,President Secretariat,47,0.0,2013,2025,9,122663572
+279,ESSO-INCOIS,47,0.0,2015,2026,5,216800216
+693,National Test House,46,0.0,2018,2021,4,15477060
+628,National Institute of Hydrology - Roorkee,46,0.0,2017,2025,5,35819735
+408,Indian Institute of Technology Kharagpur,45,0.0,2019,2026,7,63368433
+145,Chittaranjan National Cancer Institute - Kolkata,43,0.0,2015,2026,9,85845102
+654,National Institute of Technology Meghalaya,43,0.0,2021,2026,5,406356394
+311,Haj Committee of India,40,0.0,2016,2026,8,59768138
+68,Bose Institute - Kolkata,40,0.0,2016,2026,5,56254542
+496,Maulana Azad National Urdu University,39,0.0,2018,2025,7,114019778
+172,Department of Atomic Energy,39,0.0,2014,2026,8,90964084
+104,Central Institute of Psychiatry,38,0.0,2021,2025,5,275942477
+372,Indian Institute of Management Lucknow,37,0.0,2020,2026,6,61069140
+441,Institute of Pesticides Formulation Technology,37,0.0,2017,2022,6,98952147
+282,Film and Television Institute of India,36,0.0,2015,2026,6,80033640
+54,Atomic Minerals Directorate for Exploration and Research,36,0.0,2021,2025,4,40580793
+87,Central Board of Secondary Education,35,0.0,2017,2026,10,87275598
+723,Nuclear Recycle Board,34,0.0,2021,2026,6,162308810
+332,India Meteorological Department - IMD,34,0.0,2015,2026,7,11131820335
+442,Institute of Physics Bhubaneswar,34,0.0,2021,2026,6,20231568
+768,Rajiv Gandhi Institute of Petroleum Technology,33,0.0,2022,2026,5,87637599
+650,National Institute of Technology Jamshedpur,33,0.0,2017,2025,6,138009742
+653,National Institute of Technology Kurukshetra,33,0.0,2023,2026,4,27732270
+47,Artificial Limbs Manufacturing Corporation of India,33,0.0,2017,2023,4,131398068
+778,Registrar General - India,32,0.0,2016,2026,8,353400371
+239,Directorate General of Hydrocarbons,32,0.0,2017,2020,4,405898234
+613,National Institute for the Orthopaedically Handicapped,31,0.0,2015,2018,4,23876451
+283,Films Division - MIB,31,0.0,2014,2021,8,49548090
+70,Brahmaputra Board,31,0.0,2016,2025,10,4253791048
+606,National Highways and Infrastructure Development Corporation,31,0.0,2017,2026,7,8412145523
+718,North Eastern Police Academy,30,0.0,2017,2019,3,35231557
+449,International Advanced Research Centre for Powder Metallurgy and New Materials,30,0.0,2021,2026,6,98163658
+123,Central University of Punjab,30,0.0,2018,2026,3,50560316
+534,Ministry of Railways - World Bank Tenders,29,0.0,2019,2026,7,32056546160
+20,All india Institute of Medical Sciences Bilaspur,28,0.0,2024,2026,3,257078749
+462,Jawaharlal Nehru Port Trust,28,0.0,2015,2022,8,725218162
+495,Maulana Azad National Institute of Technology,27,0.0,2017,2026,8,216782700
+547,"Ministry of Urban Development,MoUD",26,0.0,2013,2017,5,601009322
+594,National Council of Educational Research and Training,26,0.0,2016,2026,9,105312442
+541,Ministry of Statistics and Programme Implementation,26,0.0,2015,2024,7,616832908
+588,National Commission for Women,25,0.0,2022,2026,3,41015565
+41,Andhra Pradesh Disaster Recovery Project,24,0.0,2016,2020,4,2198342544
+213,Department of Social Justice and Empowerment,24,0.0,2017,2019,3,35026588
+744,Petroleum Conservation Research Association,24,0.0,2017,2026,6,20533071
+466,Khadi and Village Industries Commission,24,0.0,2016,2025,8,514124769
+245,Directorate General of Training,24,0.0,2016,2026,6,267158533
+371,Indian Institute of Management Jammu,23,0.0,2019,2026,6,32732997
+646,National Institute of Technology Delhi,23,0.0,2017,2026,7,3875269310
+219,Development Commissioner(Handicrafts),23,0.0,2016,2026,6,149901450
+445,Insurance Regulatory and Development Authority of India,23,0.0,2018,2025,7,880933266
+10,Ali Yavar Jung National Institute For Hearing Handicapped - Mumbai,23,0.0,2015,2023,8,65885252
+758,Pt. Deendayal Upadhyaya Institute for the Physically Handicapped,23,0.0,2015,2026,7,23643622
+355,Indian Institute of Information Technology Guwahati,22,0.0,2023,2026,4,40587550
+379,Indian Institute of Management Sirmaur,21,0.0,2023,2025,3,32920349
+235,Directorate General of Civil Aviation,21,0.0,2016,2021,5,119902067
+346,Indian Institute of Corporate Affairs,21,0.0,2016,2022,7,222163051
+421,Indian Renewable Energy Development Agency Limited,21,0.0,2015,2020,6,69177571
+73,Building Materials and Technology Promotion Council,21,0.0,2018,2026,7,893536107
+757,"Projects and Development India Limited, Fert",21,0.0,2013,2025,8,856998796
+842,The Marine Products Export Development Authority,21,0.0,2018,2026,7,71774976
+34,All India Institute of Physical Medicine and Rehabilitation,19,0.0,2016,2019,4,14574794
+852,Tripura University,18,0.0,2023,2026,3,10972562
+26,All India Institute of Medical Sciences-Mangalagiri-Andhra Pradesh,18,0.0,2021,2026,5,215681140
+737,ONGC Videsh Ltd.,18,0.0,2018,2020,3,354137806
+91,Central Council for Research in Siddha,18,0.0,2019,2023,5,25002704
+373,Indian Institute of Management Mumbai,18,0.0,2024,2026,3,258834436
+818,Supreme Court of India,17,0.0,2023,2026,4,73660014
+185,Department of Financial Services,17,0.0,2018,2024,6,181036488719
+242,Directorate General of Shipping,17,0.0,2017,2026,4,1022860782
+719,North Eastern Regional Institute of Water and Land Management,17,0.0,2023,2026,4,254605328
+571,National Archives of India,17,0.0,2019,2025,7,1993881759
+263,Dr. Ram Manohar Lohia Hospital,17,0.0,2020,2026,5,10527435
+432,Information and Library Network Centre,17,0.0,2022,2026,3,108395840
+791,Salt Commissioners Organisation,16,0.0,2018,2026,6,26724546
+17,All India Institute of Medical Sciences-Bhopal,16,0.0,2024,2026,3,360866856
+774,Rashtriya Raksha University,16,0.0,2022,2025,3,1242517869
+458,ITER-India,16,0.0,2022,2026,5,26372019
+27,All India Institute of Medical Sciences-Patna,16,0.0,2019,2023,5,57406503
+604,National Handloom Development Corporation Ltd,16,0.0,2025,2026,2,41112652
+12,All India Football Federation,16,0.0,2017,2017,1,277726455
+183,Department of Expenditure,16,0.0,2017,2026,7,111582322
+512,Ministry of Food Processing Industries,16,0.0,2015,2025,9,424289900
+862,Visva-Bharati,15,0.0,2018,2025,3,14249169
+178,Department of Consumer Affairs,15,0.0,2015,2021,7,65369334
+144,Childrens Film Society - India,15,0.0,2015,2020,4,44101124
+826,Tea Board India,14,0.0,2018,2026,4,89104600
+111,Central Silk Board,14,0.0,2017,2022,5,17682428
+222,Development Monitoring and Evaluation Office,14,0.0,2021,2026,3,33533799
+578,National Center for Seismology,14,0.0,2017,2026,8,308464210
+705,"NH,AP,Dir. Gen, Rd Devel. and Spl. Sec(Roads Wing)",14,0.0,2012,2026,3,17546898445
+742,Petroleum and Explosives Safety Organisation,14,0.0,2017,2026,6,14924888
+777,Regional Institute of Medical Sciences,14,0.0,2018,2026,4,104960494
+671,National Judicial Academy,14,0.0,2019,2025,6,179336306
+211,Department of Science and Technology,14,0.0,2017,2026,6,180792847
+508,Ministry of  Drinking Water and Sanitation,14,0.0,2017,2024,7,898969395
+611,National Institute for Micro Small and Medium Enterprises,13,0.0,2019,2026,4,73808599
+860,Victoria Memorial Hall. Kolkata,13,0.0,2024,2025,2,6982005
+384,Indian Institute of Packaging,13,0.0,2018,2021,4,71903808
+383,Indian Institute of Mass Communication,13,0.0,2016,2019,3,322670239
+804,Semi-Conductor Laboratory (SCL),13,0.0,2023,2024,2,25135517
+784,"Revenue Dept, Govt. of AP",13,0.0,2013,2016,3,2014637804
+88,Central Bureau of Investigation-DoPT,13,0.0,2014,2017,4,291893342
+96,Central Electricity Authority - CEA,13,0.0,2015,2026,6,283488195
+861,Visakhapatnam Special Economic Zone Authority,13,0.0,2024,2026,3,114212199
+663,National Institute of Technology Uttarakhand,13,0.0,2022,2026,5,16260320
+221,Development Commissioner(MSME) - World Bank Tenders,13,0.0,2019,2026,3,108446944
+515,Ministry of Home Affairs,12,0.0,2016,2026,5,20271624
+518,Ministry of Information and Broadcasting,12,0.0,2016,2024,4,53791946
+134,Centre for Marine Living Resources and Ecology,12,0.0,2017,2018,2,26827713
+683,National Remote Sensing Centre - World Bank Tenders,12,0.0,2019,2022,4,125636310
+612,National Institute for the Mentally Handicapped,12,0.0,2014,2024,6,32461310
+601,National Fire Service College - Nagpur - MHA,12,0.0,2018,2026,4,58059827
+680,National Power Training Institute,12,0.0,2017,2020,4,37855283
+761,"PWD,Chief Engineer,Highway,Mizoram",12,0.0,2012,2013,2,564009611
+115,Central University of Haryana,12,0.0,2022,2023,2,15042241
+553,Mohali Hitech Metal Cluster Pvt. Ltd.,12,0.0,2017,2019,3,30518758
+141,Chennai Metro Rail Limited - MDB Tenders,12,0.0,2021,2024,4,74825474099
+514,Ministry of Health and Family Welfare,12,0.0,2018,2026,4,27234236
+105,Central Institute of Technology - Kokrajhar,11,0.0,2020,2024,4,309607109
+765,Rajasthan Drugs and Pharmaceuticals Limited,11,0.0,2014,2026,2,68607540
+790,Sahitya Akademi,11,0.0,2024,2026,3,65207596
+362,Indian Institute of Information Technology - Sri City Chittoor,11,0.0,2023,2023,1,57777569
+563,Narcotics Control Bureau (HQ),11,0.0,2020,2026,7,149565195
+660,National Institute of Technology Srinagar,11,0.0,2022,2026,4,64373237
+130,Central Wool Development Board,11,0.0,2019,2025,4,63508517
+548,Ministry of Water Resources,11,0.0,2015,2016,2,34991006
+386,Indian Institute of Science - Bangalore,11,0.0,2019,2026,5,382005294
+154,Council for Advancement of Peoples Action and Rural Technology,10,0.0,2016,2026,5,108108093
+762,"PWD,Govt. of Manipur",10,0.0,2012,2012,1,459959524
+480,LNJN National Institute of Criminology and Forensic Science,10,0.0,2018,2026,3,14283941
+460,Jawaharlal Institute of Postgraduate Medical Education and Research JIPMER- Puducherry Central Autonomous Body under MOH and FW- GOI),10,0.0,2020,2023,4,107755983
+113,Central Soil and Materials Research Station,10,0.0,2016,2026,5,7843641
+567,National Agricultural Cooperative Marketing Federation of India Ltd.,10,0.0,2019,2023,4,12417507844
+42,Andhra Pradesh MSME Developement Corporation,10,0.0,2023,2026,4,454871743
+294,Global Centre for Nuclear Energy Partnership,10,0.0,2021,2025,5,79828610
+35,All India Institute of Speech and Hearing,10,0.0,2020,2022,3,18487098
+829,TEST,9,0.0,2013,2018,4,123454625634
+499,Mercantile Marine Department,9,0.0,2018,2026,5,89094589
+90,Central Council for Research in Homoeopathy,9,0.0,2019,2025,4,11582036
+98,Central Forensic Science Laboratory - CBI,9,0.0,2019,2021,3,2691328
+577,National Book Trust-India-Dept of Higher Education,9,0.0,2021,2024,4,20204569
+117,Central University of Jammu,9,0.0,2023,2026,4,100276114
+56,Automotive Research Association of India,9,0.0,2017,2019,3,57557941
+290,Gati Shakti Vishwavidyalaya,9,0.0,2025,2026,2,97583707
+856,University of Allahabad,9,0.0,2017,2021,4,183158471
+182,Department of Empowerment of Persons with Disabilities,9,0.0,2021,2022,2,4435517
+745,Petroleum Planning and Analysis Cell,8,0.0,2015,2019,5,8896139
+661,National Institute of Technology Srinagar - World Bank Tenders,8,0.0,2020,2021,2,18688806
+794,Santacruz Electronics Export Processing Zone Special Economic Zone Mumbai,8,0.0,2022,2024,2,385247118
+830,Textiles Committee,8,0.0,2016,2026,5,16349278
+151,Com and Sec. (Works and Housing) Govt. of Nagaland,8,0.0,2012,2012,1,205999613
+57,Babasaheb Bhimrao Ambedkar University - Lucknow,8,0.0,2017,2018,2,74082743
+685,National Rural Infrastructure Development Agency,8,0.0,2020,2022,3,4566501
+191,Department of Heavy Industry,8,0.0,2014,2016,3,23673907
+771,Rajiv Gandhi University,7,0.0,2019,2022,3,301878215
+415,Indian Maritime University,7,0.0,2022,2024,3,14425517
+412,Indian Institute of Technology Ropar,7,0.0,2024,2026,3,48272627
+487,Mahatma Gandhi Institute for Rural Industrilization,7,0.0,2020,2025,5,505419046
+335,Indian Bureau of Mines,7,0.0,2016,2018,3,23498892
+323,Home Department Puducherry,7,0.0,2021,2021,1,13439997
+32,All India Institute of Medical Sciences-Rishikesh,7,0.0,2017,2018,2,116666251
+246,Directorate of Advertising and Visual Publicity,7,0.0,2016,2020,4,2734564
+652,National Institute of Technology Karnataka - World Bank Tenders,7,0.0,2020,2021,2,14768583
+205,Department of Publication,7,0.0,2016,2017,2,2339462
+75,Bureau of Civil Aviation Security,7,0.0,2014,2018,5,252371942
+133,Centre for High Technology,7,0.0,2016,2026,6,6268627
+817,Staff Selection Commission,7,0.0,2017,2023,3,566974
+850,Transmission Corporation of Andhra Pradesh Limited,7,0.0,2017,2018,2,2423809336
+11,All India Council for Technical Education,7,0.0,2017,2024,4,180908108
+9,Aligarh Muslim University,7,0.0,2026,2026,1,13533561
+93,Central Council for Research in Yoga and Naturopathy,7,0.0,2023,2026,4,2488863002
+427,Indira Gandhi Centre for Atomic Research,6,0.0,2024,2024,1,16664030
+543,Ministry of Steel,6,0.0,2014,2019,4,2680531
+391,Indian Institute of Science Education and Research - Mohali,6,0.0,2016,2017,2,2787102
+469,Krishna River Management Board,6,0.0,2016,2021,5,36061108
+238,Directorate General of Foreign Trade,6,0.0,2014,2022,3,15999791
+430,Indira Gandhi Rashtriya Manav Sangrahalaya,6,0.0,2022,2024,2,4540872
+672,National Legal Services Authority,6,0.0,2019,2019,1,5835215
+614,National Institute for the Visually Handicapped,6,0.0,2016,2020,3,5272291
+114,Central University of Gujarat,6,0.0,2017,2022,3,17660426
+116,Central University of Himachal Pradesh,6,0.0,2022,2023,2,13585637
+428,Indira Gandhi National Centre for the Arts,6,0.0,2017,2019,3,28830965
+689,National  Skill  Development  Agency,6,0.0,2014,2017,3,540824293
+3,ABV- Indian Institute of Information Technology and Management,6,0.0,2020,2021,2,24185970
+726,Office of Chief Controller of Accounts (Finance) - DEA,6,0.0,2018,2022,5,3173339
+74,Bundelkhand Saur Urja Limited,5,0.0,2018,2021,4,5035593
+504,Ministry of Culture,5,0.0,2018,2026,3,1676943383
+89,Central Cottage Industries Corporation of India Ltd.,5,0.0,2018,2022,3,25056928
+675,National Mission for Clean Ganga,5,0.0,2020,2022,2,328427124
+201,Department of Personnel and Training,5,0.0,2016,2021,4,50780209
+756,Principal Chief Controller of Accounts-MORTH,5,0.0,2016,2019,2,12809414
+519,Ministry of Labour and Employment,5,0.0,2017,2026,3,5339441
+711,NITTTR Chennai,5,0.0,2025,2026,2,6118302
+109,Central Registry of Securitization Asset Reconstruction and Security Interest of India,5,0.0,2022,2023,2,13409762
+687,National Savings Institute,5,0.0,2019,2021,3,20483500
+192,Department of Higher Education,5,0.0,2015,2018,3,31869696
+215,Department of Sports,5,0.0,2017,2021,3,101001964
+844,Thermax Limited Pune - DST,5,0.0,2026,2026,1,45440784
+592,National Council for Promotion of Urdu Language,5,0.0,2017,2022,3,72795438
+526,Ministry of Panchayati Raj,4,0.0,2015,2019,3,67930600
+341,Indian Council of Social Science Research,4,0.0,2022,2023,2,26764520
+781,Research and Information System for Developing Countries,4,0.0,2018,2020,2,4576204
+867,Water Resource Department,4,0.0,2019,2025,2,5331659559
+494,Manipur University,4,0.0,2018,2018,1,159075209
+308,Ground Water Department - Telangana,4,0.0,2018,2020,3,35450890
+293,Ghani Khan Choudhury Institute of Engineering and Technology,4,0.0,2019,2022,4,4506398
+865,V.V.Giri National Labour Institute,4,0.0,2019,2026,2,1343996
+632,National Institute of Ocean Technology,4,0.0,2015,2015,1,1273273
+439,Institute of Hotel Management Catering Technology and Applied Nutrition-Goa,4,0.0,2020,2020,1,2133182
+25,All India Institute of Medical Sciences - Madurai,4,0.0,2024,2026,3,1680134
+573,National Atlas and Thematic Mapping Organisation,4,0.0,2018,2020,2,42672217
+438,Institute of Advanced Study in Science and Technology,4,0.0,2017,2019,3,6621769
+264,Dr. Syama Prasad Mookerjee - National Institute of Water and Sanitation (SPM-NIWAS),4,0.0,2025,2026,2,21624999
+208,Department of Rural Development,4,0.0,2024,2026,3,390823862
+119,Central University of Karnataka,4,0.0,2016,2026,4,25930401
+677,National Museum-Janpath - New Delhi,4,0.0,2019,2019,1,41125606
+465,Kendriya Vidyalaya Sangathan,4,0.0,2017,2019,3,1113401912
+681,National Productivity Council,4,0.0,2018,2020,2,9707750
+329,IITD-AIA Foundation For Smart Manufacturing,4,0.0,2020,2026,3,4222344
+82,Capital City Development and Management Corporation(CCDMC)-Kedareswarpet-Vijayawada,4,0.0,2016,2016,1,10913730135
+299,Government of Chhattisgarh,4,0.0,2020,2021,2,178072017
+195,Department of Investment and Public Asset Management,4,0.0,2020,2025,3,95000001
+33,All India Institute of Medical Sciences Vijaypur Jammu,4,0.0,2025,2026,2,27160286
+531,Ministry of Power,4,0.0,2015,2019,3,292731
+869,Wildlife Institute of India,4,0.0,2015,2022,3,5473904
+482,Lok Sabha Secretariat,4,0.0,2019,2026,4,26714798
+146,Coal Mines Provident Fund Organisation,4,0.0,2019,2023,2,26643000
+538,Ministry of Skill Development and Entrepreneurship,3,0.0,2016,2023,3,96847087
+568,National Agri-Food Biotechnology Institute,3,0.0,2018,2026,2,5672039
+244,Directorate General of Trade Remedies,3,0.0,2023,2024,2,8352423
+734,Office of the Textiles Commissioner,3,0.0,2017,2026,3,18077589
+250,Directorate of Estates,3,0.0,2017,2026,2,52058386
+637,National Institute of Rural Development-MoRD,3,0.0,2014,2023,3,20749812
+820,Survey  of India-World Bank Tenders,3,0.0,2018,2019,2,819830125
+780,Rehabilitation Council of India,3,0.0,2016,2020,2,8608516
+186,Department of Fisheries,3,0.0,2020,2025,2,106774630
+37,Amaravati Development Corporation Limited,3,0.0,2017,2017,1,7811443512
+177,Department of Commerce,3,0.0,2017,2021,2,39276960
+618,National Institute of Design Andhra Pradesh,3,0.0,2021,2023,3,2804658
+752,Pr.CCA - CBEC,3,0.0,2016,2022,3,85551800
+180,Department of Economic Affairs,3,0.0,2013,2015,2,54052875
+5,Agricultural Developmnt Trust Baramati,3,0.0,2022,2022,1,18113034
+317,Hindustan Newsprint Limited,3,0.0,2017,2018,2,635604
+455,Inter-University Centre for Astronomy and Astrophysics,3,0.0,2019,2019,1,641871
+562,Nalanda University,3,0.0,2016,2020,3,7695292773
+792,Sangeet Natak Akademi,3,0.0,2020,2026,3,2211363
+586,National commission for Protection Of Child Rights,3,0.0,2016,2017,2,17400000
+770,Rajiv Gandhi National Institute of Youth Development,3,0.0,2020,2020,1,4419628
+376,Indian Institute of Management-Rajiv Gandhi - Shillong,3,0.0,2017,2025,3,207000
+385,Indian Institute of Petroleum and Energy,3,0.0,2022,2023,2,12088296
+673,National Library,3,0.0,2020,2024,3,56851382
+446,Integrated Coastal and Marine Mgnt Project Dirte,3,0.0,2015,2026,3,8363454
+464,Joint Electricity Regulatory Commission for UT of Jammu and Kashmir and UT of Ladakh,3,0.0,2021,2023,2,17530001
+717,North Eastern Institute of Ayurveda And Homoeopathy,3,0.0,2025,2025,1,5774282
+286,Food Safety and Standards Authority of India,3,0.0,2021,2023,2,12299968
+616,National Institute of Biologicals - Noida,3,0.0,2019,2019,1,1329924
+668,National Intelligence Grid,2,0.0,2016,2016,1,5400942
+572,National Assessment and Accreditation Council,2,0.0,2017,2017,1,129012
+262,Dr. Harisingh Gour Vishwavidyalaya,2,0.0,2021,2021,1,3995000
+253,Directorate of Forensic Science Services,2,0.0,2018,2019,2,9120894
+251,Directorate of Field Publicity,2,0.0,2016,2026,2,2705000
+64,Board of Apprenticeship Training (Southern Region),2,0.0,2023,2023,1,2720
+249,Directorate of Coordination Police Wireless,2,0.0,2016,2025,2,882703583
+24,All India Institute of Medical Sciences-Jodhpur,2,0.0,2018,2018,1,42998189
+209,Department of School Education and Literacy,2,0.0,2026,2026,1,4177932
+30,All India Institute of Medical Sciences - Rajkot,2,0.0,2025,2026,2,2434772
+544,Ministry of Textiles,2,0.0,2020,2020,1,19532500
+698,National Water Development Agency,2,0.0,2023,2024,2,40832898481
+200,Department of Official Language,2,0.0,2017,2017,1,39421
+727,Office of  Controller of Certifying Authorities,2,0.0,2017,2019,2,7330000
+728,Office of Pr. CCA MHA,2,0.0,2015,2026,2,19869190
+521,"Ministry of Micro, Small and Medium Enterprises",2,0.0,2013,2024,2,37385660
+749,"Police Modernisation(PM),MHA",2,0.0,2014,2015,2,3991067
+501,Ministry of Civil Aviation,2,0.0,2017,2017,1,16054000
+344,Indian Institute of Advanced Study,2,0.0,2019,2019,1,32600000
+348,Indian Institute of Entrepreneurship,2,0.0,2022,2024,2,5944000
+158,Dattopant Thengadi National Board For Workers Education and Development,2,0.0,2020,2026,2,6075773
+767,Rajiv Gandhi Centre for Aquaculture (RGCA),2,0.0,2024,2024,1,11948173
+491,Main Secretariat - MSJE,2,0.0,2015,2016,2,2656400
+490,Main Secretariat - Ministry of AYUSH,2,0.0,2018,2021,2,350000
+477,Land Ports Authority of India,2,0.0,2019,2019,1,1780100035
+8,Airports Authority of India,2,0.0,2017,2017,1,9476172109
+801,School of Planning and Architecture - Vijayawada,2,0.0,2020,2024,2,4117806
+140,Chennai Metro Rail Limited - ADB Tenders,2,0.0,2021,2021,1,37432564920
+364,Indian Institute of Information Technology Una,2,0.0,2026,2026,1,617750
+810,Song and Drama Division,2,0.0,2017,2018,2,163593
+124,Central University of Rajasthan,2,0.0,2025,2025,1,4988034
+122,Central University of Odisha,2,0.0,2026,2026,1,2166070
+824,Tata Institute of Social Sciences,2,0.0,2025,2025,1,1618987
+83,Central Administrative Tribunal,2,0.0,2017,2018,2,248851
+382,Indian Institute of Management Visakhapatnam,2,0.0,2024,2025,2,2850310
+846,Tirumala Tirupati Devasthanams,2,0.0,2024,2025,2,1842147
+855,University Grants Commission,2,0.0,2023,2025,2,400000
+416,Indian Museum - Kolkata,2,0.0,2023,2023,1,261365202
+857,University of Hyderabad,2,0.0,2019,2019,1,2429572
+108,Central Pollution Control Board- World Bank Tenders,2,0.0,2018,2020,2,471772741
+296,Government e-Marketplace (GeM),2,0.0,2024,2026,2,18871970
+583,National Centre for Medium Range Weather Forecasting,2,0.0,2015,2015,1,992000
+358,Indian Institute of Information Technology Kottayam,1,0.0,2026,2026,1,8000000
+196,Department of Justice,1,0.0,2017,2017,1,10000
+420,Indian Ports Association,1,0.0,2017,2017,1,2975510648
+475,Lanco Teesta Hydro Power Limited,1,0.0,2021,2021,1,1784784
+474,Lalit Kala Akademi,1,0.0,2020,2020,1,10712001
+440,Institute of Nano Science and Technolgy - Mohali,1,0.0,2021,2021,1,3620764
+80,Cabinet Secretariat,1,0.0,2020,2020,1,526397
+641,National Institute of TB and Respiratory Diseases,1,0.0,2026,2026,1,1463200
+803,Securities and Exchange Board of India,1,0.0,2025,2025,1,0
+470,Labour Bureau,1,0.0,2019,2019,1,322704
+252,Directorate of Film Festivals,1,0.0,2018,2018,1,2517200
+630,National Institute of Mental Health and Neuro Sciences,1,0.0,2026,2026,1,263000000
+260,Dr Ambedkar International Centre,1,0.0,2025,2025,1,21000000
+197,Department of Land Resources,1,0.0,2015,2015,1,2850000
+2,36th International Geological Congress,1,0.0,2019,2019,1,392280
+539,Ministry of Skill Development and Entrepreneurship - World Bank Tenders,1,0.0,2026,2026,1,40946000
+699,National Water Informatics Centre,1,0.0,2025,2025,1,6499300
+261,Dr.B.R.Ambedkar National Institute of Technology-Jalandhar,1,0.0,2024,2024,1,135
+202,Department of Personnel and Training - World Bank tenders,1,0.0,2022,2022,1,145824499
+690,National Sports University Manipur,1,0.0,2022,2022,1,3925093
+597,National Disaster Management Authority,1,0.0,2019,2019,1,588000
+589,National Company Law Tribunal,1,0.0,2025,2025,1,5000000
+121,Central University of Kerala,1,0.0,2020,2020,1,190000
+206,Department of Public Enterprises,1,0.0,2018,2018,1,1200400
+676,National Museum Institute of the History of Art - Conservation and Museology,1,0.0,2018,2018,1,6730174
+617,National Institute of Biomedical Genomics,1,0.0,2026,2026,1,629
+545,Ministry of Tourism,1,0.0,2021,2021,1,11044
+605,National Health Authority,1,0.0,2021,2021,1,1025191651
+670,National Investigation Agency,1,0.0,2025,2025,1,12720
+118,Central University of Jharkhand,1,0.0,2021,2021,1,7861013
+549,Ministry of Water Resources - RD and GR - World Bank Tenders,1,0.0,2024,2024,1,32114721
+552,Mizoram University,1,0.0,2019,2019,1,1
+101,Central Information Commission,1,0.0,2022,2022,1,40493449
+314,Hemisphere Properties India Limited,1,0.0,2015,2015,1,6000000
+451,International Financial Services Centres Authority,1,0.0,2026,2026,1,276630675
+304,Government of Madhya Pradesh,1,0.0,2025,2025,1,178080896
+310,Gurukula Kangri Vishwavidyalaya,1,0.0,2022,2022,1,209839
+23,All India Institute of Medical Sciences-Guwahati,1,0.0,2022,2022,1,3966975
+655,National Institute of Technology Mizoram,1,0.0,2025,2025,1,0
+851,Tribal Cooperative Marketing Development Federation of India Limited,1,0.0,2021,2021,1,1
+754,Prime Ministers Office,1,0.0,2015,2015,1,15897600
+43,Anthropological Survey of India,1,0.0,2025,2025,1,43921901
+422,Indian Renewable Energy Development Agency Limited - World Bank Tenders,1,0.0,2020,2020,1,73500000
+759,Public Enterprises Selection Board,1,0.0,2018,2018,1,1915152
+241,Directorate General of Mines Safety,1,0.0,2020,2020,1,6956100
+748,Polavaram Project Authority,1,0.0,2021,2021,1,485117
+349,Indian Institute of Foreign Trade,1,0.0,2019,2019,1,100343098
+593,National Council for Teacher Education,1,0.0,2018,2018,1,1195500
+301,Government of Gujarat,1,0.0,2022,2022,1,1
+157,DAHIWADI COLLEGE - MSME,1,0.0,2020,2020,1,4800000
+769,Rajiv Gandhi National Aviation University,1,0.0,2025,2025,1,150000
+276,Entrepreneurship Development Institute of India,1,0.0,2023,2023,1,37331060
+343,Indian Cyber Crime Coordination Centre (I4C),1,0.0,2023,2023,1,97649484
+429,Indira Gandhi National Open University,1,0.0,2016,2016,1,350000
+354,Indian Institute Of Information Technology Design and Manufacturing Kurnool,1,0.0,2024,2024,1,8900
+356,Indian Institute of Information Technology - Kalyani,1,0.0,2025,2025,1,157
+357,Indian Institute of Information Technology Kota,1,0.0,2024,2024,1,13606575
+149,Coffee Board,1,0.0,2021,2021,1,427600
+733,Office of the Controller of Accounts,1,0.0,2014,2014,1,5872184
+732,Office of the Controller General of Accounts - DoE,1,0.0,2018,2018,1,100
+730,Office of Pr. CCA MoP,1,0.0,2016,2016,1,771277
+729,Office of Pr. CCA- Ministry of Earth Sciences,1,0.0,2016,2016,1,2434808
+79,Bureau of Police Research and Development,1,0.0,2018,2018,1,765000
+481,Lokpal of India,1,0.0,2024,2024,1,59944000

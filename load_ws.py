@@ -17,7 +17,7 @@ for f in sorted(glob.glob("results/*.csv")):
     rows = list(csv.reader(open(f)))
     head, body = rows[0], rows[1:]
     cls = [i for i, h in enumerate(head) if h in ("class", "class_a", "class_b")]
-    kept = [r for r in body if all(r[i] in OK for i in cls)]
+    kept = [r for r in body if all(r[i] in OK for i in cls)] if f.endswith("_named.csv") else body
     name = re.sub(r"_named$", "", os.path.basename(f)[:-4])
     cols = ", ".join(f'"{h}" {ptype([r[i] for r in kept])}' for i, h in enumerate(head))
     buf = io.StringIO(); csv.writer(buf).writerows(kept)
